@@ -1,0 +1,225 @@
+FUENTES DE TRABAJO · Corte documental 13 de diciembre de 2026
+
+[C0] Shionogi España · Áreas de interés
+Sitúa el trabajo en enfermedades infecciosas, salud de la mujer y otras áreas. El ámbito de I+D del grupo excede la cartera española.
+https://www.shionogi.com/eu-es/es/innovation/our-areas-of-focus.html
+
+[C1] AEMPS · CIMA por titular
+Registros observados por laboratorio. Se deben leer labtitular, labcomercializador y comerc por separado y contrastar otras marcas por nombre.
+https://cima.aemps.es/cima/rest/medicamentos?laboratorio=shionogi
+
+[C2] AEMPS · Anaomi y Anaomi Diario
+77525 y 77522. Sandoz figura como titular y Shionogi S.L.U. como comercializador. Ambas entradas con comerc verdadero al consultar.
+https://cima.aemps.es/cima/rest/medicamentos?nombre=anaomi
+
+[C3] AEMPS · Ceciliana y Ceciliana Diario
+78551 y 78552. Sandoz figura como titular y Shionogi S.L.U. como comercializador. Ambas entradas con comerc verdadero al consultar.
+https://cima.aemps.es/cima/rest/medicamentos?nombre=ceciliana
+
+[C4] AEMPS · Anaomi, ficha técnica
+Apartados 2 y 4.1. Levonorgestrel y etinilestradiol. Anticoncepción oral.
+https://cima.aemps.es/cima/dochtml/ft/77525/FT_77525.html
+
+[C5] AEMPS · Ceciliana, ficha técnica
+Apartados 2 y 4.1. Dienogest y etinilestradiol. Entre sus indicaciones figura la anticoncepción oral.
+https://cima.aemps.es/cima/dochtml/ft/78551/FT_78551.html
+
+[C6] AEMPS · Senshio, ficha técnica
+Apartados 2 y 4.1. Ospemifeno. La indicación se refiere a atrofia vulvovaginal sintomática moderada o grave en mujeres posmenopáusicas.
+https://cima.aemps.es/cima/dochtml/ft/114978002/FT_114978002.html
+
+[C7] Sanidad · BIFIMED, CN 726061
+Mulpleo. En diciembre de 2026 la presentación figura de baja por falta de comercialización. La ficha histórica también contiene información de financiación.
+https://www.sanidad.gob.es/farmacia/medicamentos.do?cn=726061&metodo=verDetalle
+
+[C8] EMA · Mulpleo
+Lusutrombopag. Contexto de trombocitopenia grave en personas adultas con enfermedad hepática crónica ante determinados procedimientos.
+https://www.ema.europa.eu/en/medicines/human/EPAR/mulpleo
+
+[C9] EMA · Rizmoic
+Naldemedina. Estreñimiento inducido por opioides en adultos previamente tratados con un laxante. Para la responsabilidad comercial en España, ver C1.
+https://www.ema.europa.eu/en/medicines/human/EPAR/rizmoic
+
+[C10] Shionogi · Acuerdo con F2G
+1 dic 2026. La operación se anuncia sujeta a condiciones de cierre. Olorofim se describe como antifúngico en investigación, sin autorización de comercialización en este documento.
+https://www.shionogi.com/global/en/news/2026/12/202612011.html
+
+[C11] Shionogi · Cierre de IntraBio
+18 nov 2026. El grupo comunica que ha cerrado la adquisición e incorpora Aqneursa. Distingue las condiciones de Estados Unidos y Europa.
+https://www.shionogi.com/global/en/news/2026/11/e20261118_1.html
+
+[C12] EMA · Aqneursa
+Autorización UE de 19 ene 2026. Levacetileucina en las manifestaciones neurológicas de Niemann-Pick C, en la población y condiciones delimitadas en la ficha europea.
+https://www.ema.europa.eu/en/medicines/human/EPAR/aqneursa
+
+[C13] Shionogi · Informe integrado 2026
+La página de cartera global incluye nombres como Fetroja, Xocova y Xofluza. Requiere contraste por territorio, derechos y marca local.
+https://www.shionogi.com/content/dam/shionogi/global/investors/ir-library/annual-report-integrated-report/pdf/ir2026/SHIONOGI_IR26E_all_1105.pdf#page=4
+
+[Z1] EMA · Evaluación de Zokovea
+Cronología del procedimiento. El CHMP emitió su dictamen favorable el 23 jul 2026. El dictamen es un hito distinto de la autorización.
+https://www.ema.europa.eu/en/documents/assessment-report/zokovea-epar-public-assessment-report_en.pdf#page=13
+
+[Z2] EMA · Zokovea
+Ensitrelvir para la prevención de COVID-19 tras exposición en adultos y adolescentes desde 12 años. El EPAR fecha la autorización válida en la UE el 18 sep 2026.
+https://www.ema.europa.eu/en/medicines/human/EPAR/zokovea
+
+[Z3] Shionogi · Comunicado sobre Zokovea
+28 sep 2026. La compañía anuncia la autorización. La fecha del comunicado corporativo es posterior a la de la decisión que describe.
+https://www.shionogi.com/global/en/news/2026/09/20260928.html
+
+[Z4] Congreso · Mesa de 15 ene 2026
+Referencia 181/000893/0002. Se mantiene una pregunta sobre el diseño de la reserva y las compras previstas. Es una actuación parlamentaria, sin adjudicación identificada.
+https://app.congreso.es/portales-api-margo/p1/acta-mesa?fecha=15%2F01%2F2026&sesion=1&tipoDocumento=2#page=200
+
+[Z5] Sanidad · Plan estatal de preparación
+24 nov 2026. Comunicación del Consejo de Ministros sobre el plan estatal y la reserva. Comparte hecho de origen con la publicación normativa de Z6.
+https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=7010&metodo=detalle
+
+[Z6] BOE · RD 1072/2026, plan, apartado 17
+Real decreto del 25 nov, publicado el 26 y en vigor desde el 27 nov 2026. El apartado 17 del plan contempla una reserva estratégica nacional y un grupo de trabajo. El apartado no identifica una compra de ensitrelvir.
+https://www.boe.es/buscar/act.php?id=BOE-A-2026-24809
+
+[Z7] CIMA · Consulta por Zokovea
+Búsqueda dinámica por denominación. En el corte de trabajo no devolvió registro. El resultado vacío no resuelve el acceso local ni invalida el EPAR.
+https://cima.aemps.es/cima/rest/medicamentos?nombre=zokovea
+
+[Z8] Sanidad · BIFIMED
+Buscador del estado de financiación. Registrar el mes, presentación y código nacional si se recuperan. El enlace general no prueba un estado concreto.
+https://www.sanidad.gob.es/farmacia/medicamentos.do
+
+[Z9] Plataforma de Contratación del Sector Público
+Buscar por objeto, órgano, expediente y fase. Un anuncio de licitación no basta para atribuir un contrato.
+https://contrataciondelestado.es/wps/portal/plataforma
+
+[Z10] TED · Contratación pública europea
+Para búsqueda europea, comprobar si el anuncio es de planificación, licitación, adjudicación o modificación y qué países, lotes y proveedores identifica.
+https://ted.europa.eu/es/
+
+[Z11] EMA · Kavigale
+La ficha europea lo sitúa en profilaxis previa a la exposición en una población específica. La proximidad temática no establece equivalencia.
+https://www.ema.europa.eu/en/medicines/human/EPAR/kavigale
+
+[Z12] EMA · Paxlovid
+Su ámbito europeo es tratamiento de COVID-19 en una población definida. Clasificar la finalidad antes de agrupar documentos.
+https://www.ema.europa.eu/en/medicines/human/EPAR/paxlovid
+
+[Z13] Comisión Europea · Registro UE de Zokovea
+Ficha de la Unión para contrastar las versiones de la decisión sobre el medicamento, sin confundirlas con decisiones nacionales de adquisición.
+https://ec.europa.eu/health/documents/community-register/html/h2062.htm
+
+[W1] Te Toca · Recorrido para usuarias
+Menú de la guía de autoexploración, acceso a contenido educativo y bloque de expertas. La versión consultada muestra seis perfiles. No documenta contratos ni datos de audiencia.
+https://cloud.tetocaporsalud.es/usuarias/inicio
+
+[W2] Te Toca · Recorrido profesional
+Página de campaña para profesionales. Menciona a mujeres de 40 a 65 años y describe un kit de consulta con folletos. La solicitud y la suscripción son acciones distintas. Indica unidades limitadas.
+https://cloud.tetocaporsalud.es/profesionales/inicio
+
+[W3] Theramex España · Conversación sobre menopausia
+Material imprimible para preparar una visita. Referencia de formato editorial. No se aportan aquí datos comparables de uso.
+https://www.theramex.com/es/menopausia/consulta-con-tu-medico-sobre-la-menopausia/
+
+[W4] Sanidad · Hablemos de la menopausia
+La nota del 25 feb 2025 presenta una iniciativa institucional con recursos de divulgación en diferentes medios. Es un antecedente, no una novedad semanal.
+https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6625
+
+[W5] EMA · Intrarosa
+La indicación europea recoge atrofia vulvar y vaginal sintomática tras la menopausia. Existe solapamiento temático con C6, sin comparación de eficacia.
+https://www.ema.europa.eu/en/medicines/human/EPAR/intrarosa
+
+[W6] EMA · Veoza
+La indicación europea se refiere a síntomas vasomotores asociados a la menopausia. Es otra necesidad dentro del mismo territorio editorial.
+https://www.ema.europa.eu/en/medicines/human/EPAR/veoza
+
+[F1] AEMPS · Fetcroja, ficha técnica
+Apartado 4.1 consultado. Cefiderocol, infecciones por microorganismos gramnegativos aerobios en adultos con opciones terapéuticas limitadas. Revisar la versión antes de cada reutilización.
+https://cima.aemps.es/cima/dochtml/ft/1201434/FT_1201434.html
+
+[F2] EMA · Variación de Fetcroja
+VR-0000347573. Dictamen favorable del CHMP del 10 dic, publicado el 11 dic 2026. Propone extender la indicación a población pediátrica desde el nacimiento. El texto remite a una decisión posterior de la Comisión.
+https://www.ema.europa.eu/en/medicines/human/variation/fetcroja
+
+[F3] EMA · EPAR de Fetcroja
+Informe público europeo. En el corte consultado el resumen describe el ámbito en adultos. Distinguir este documento del dictamen de variación.
+https://www.ema.europa.eu/en/medicines/human/EPAR/fetcroja
+
+[F4] AEMPS · Informe de posicionamiento de Fetcroja
+Informe publicado el 12 ene 2023 según la portada. Sirve de contexto nacional histórico. Su título automático en un buscador puede ser engañoso. No acredita la política de un hospital.
+https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2023/IPT-087-2023-Fetcroja.pdf#page=1
+
+[F5] PRAN · Equipos PROA hospitalarios
+Norma de certificación publicada el 8 feb 2023. Aporta contexto organizativo y estándares para programas de optimización del uso de antibióticos. No da el protocolo local de un centro.
+https://resistenciaantibioticos.es/es/publicaciones/norma-para-la-certificacion-de-los-equipos-proa-hospitalarios
+
+[F6] EMA · Emblaveo
+Aztreonam y avibactam. Otra ficha del espacio hospitalario de gramnegativos. Mantener separadas sus indicaciones y condiciones.
+https://www.ema.europa.eu/en/medicines/human/EPAR/emblaveo
+
+[F7] EMA · Zavicefta
+Ceftazidima y avibactam. Otra referencia pública de esta área. Su ámbito poblacional no se traslada a Fetcroja.
+https://www.ema.europa.eu/en/medicines/human/EPAR/zavicefta
+
+[F8] Comisión Europea · Registro de Fetcroja
+Punto de revisión para resolver una posible decisión de la Comisión y sus anexos. Se debe localizar el acto concreto antes de modificar el material.
+https://ec.europa.eu/health/documents/community-register/html/h1434.htm
+
+[L1] BOE · Real Decreto 1416/1994
+Artículo 1.4.d. Para la exclusión relativa a información sobre salud o enfermedades importa también la referencia indirecta a medicamentos. Revisar copy, imagen y recorrido completo.
+https://www.boe.es/buscar/act.php?id=BOE-A-1994-17681
+
+[L2] BOE · Real Decreto Legislativo 1/2015
+Artículo 80. Condiciones de publicidad de medicamentos al público. En los ejercicios abiertos se excluyen promoción de medicamentos de prescripción y promesas clínicas.
+https://www.boe.es/buscar/act.php?id=BOE-A-2015-8343#a80
+
+[T1] OpenAI · Investigación en profundidad
+Elegir fuentes, revisar el plan de investigación y comprobar las referencias del informe.
+https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt
+
+[T2] Microsoft · Investigador en Copilot
+Usar Investigador solo si aparece en el entorno autorizado. Las fichas permiten trabajar también con un chat ordinario.
+https://support.microsoft.com/es-es/microsoft-365-copilot/get-started-with-researcher-in-microsoft-365-copilot
+
+[T3] Google · Conversación con fuentes
+La ayuda describe selección de fuentes y consulta de pasajes citados. La interfaz puede mostrar Gemini Notebook.
+https://support.google.com/gemininotebook/answer/16179559?hl=es
+
+[T4] Microsoft · Agentes declarativos
+Separar instrucciones, conocimiento y capacidades. En el ejercicio se omiten conectores y acciones.
+https://learn.microsoft.com/es-es/microsoft-365/copilot/extensibility/declarative-agent-best-practices
+
+[T5] OpenAI · Generar y editar imágenes
+Referencia para la demostración con una imagen de práctica. Usar únicamente herramientas autorizadas para cada material.
+https://help.openai.com/es-es/articles/11084440-images-in-chatgpt
+
+[P1] AEMPS · CIMA, Senshio · 114978002
+CN 707667. Consta comercialización en el registro y en la presentación consultada.
+https://cima.aemps.es/cima/rest/medicamento?nregistro=114978002
+
+[P2] AEMPS · CIMA, Anaomi · 77525
+El CN 698073, envase de 1 × 21, tiene comerc falso. El CN 698074, envase de 3 × 21, tiene comerc verdadero. El campo general del registro 77525 es verdadero.
+https://cima.aemps.es/cima/rest/medicamento?nregistro=77525
+
+[P3] AEMPS · CIMA, Anaomi Diario · 77522
+Los CN 698067 y 698068 corresponden a las presentaciones de 1 × 28 y 3 × 28, respectivamente. Ambos constan comercializados.
+https://cima.aemps.es/cima/rest/medicamento?nregistro=77522
+
+[P4] AEMPS · CIMA, Ceciliana · 78551
+Los CN 701767 y 701768 corresponden a 21 y 3 × 21 comprimidos. Ambos constan comercializados.
+https://cima.aemps.es/cima/rest/medicamento?nregistro=78551
+
+[P5] AEMPS · CIMA, Ceciliana Diario · 78552
+Los CN 701770 y 701773 corresponden a 28 y 3 × 28 comprimidos. Ambos constan comercializados.
+https://cima.aemps.es/cima/rest/medicamento?nregistro=78552
+
+[P6] AEMPS · CIMA, Fetcroja · 1201434
+El CN 728609 de 10 viales figura comercializado. La información de la presentación debe leerse junto con la ficha técnica.
+https://cima.aemps.es/cima/rest/medicamento?nregistro=1201434
+
+[P7] AEMPS · CIMA, Mulpleo · 1181348001
+El CN 726061 figura sin comercialización. Contrastar el dato del registro y el de Sanidad (C7).
+https://cima.aemps.es/cima/rest/medicamento?nregistro=1181348001
+
+[P8] Vademécum · Directorio de Shionogi S.L.U.
+Fuente secundaria de contraste. En el corte consultado muestra siete productos, entre ellos Mulpleo. Para el estado de una presentación concreta, comprobar CIMA por CN.
+https://www.vademecum.es/es/laboratorios/shionogi-slu

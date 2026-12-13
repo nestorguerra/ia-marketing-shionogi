@@ -1,0 +1,115 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="theme-color" content="#D80C24"><title>Comprobador de campañas · Shionogi</title><style>*{box-sizing:border-box} :root{font:15px/1.53 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--red:#D80C24;--dark:#AD0014;--ink:#2D313F;--muted:#545863;--border:#dfe0e5;--rose:#fff2f3;color:var(--ink);background:#fafafb;font-synthesis:none}
+body{margin:0;word-wrap:break-word} main{max-width:970px;margin:auto;padding:clamp(14px,3vw,34px);padding-bottom:36px}header{margin-bottom:20px} header small,.number{font-size:.77rem;letter-spacing:.075em;text-transform:uppercase;font-weight:720;color:var(--red)}
+h1,h2,h3,p,blockquote{margin:0}h1{font-size:clamp(1.62rem,4vw,2.1rem);letter-spacing:-.045em;line-height:1.12;margin:7px 0 11px}h2{font-size:1.18rem;letter-spacing:-.019em;line-height:1.24;margin:0 0 11px}h3{font-size:1.03rem;line-height:1.28;margin:14px 0 7px} p,li,.light{color:var(--muted)}p+p{margin-top:8px}blockquote{padding-left:14px;margin:12px 0 18px;font-size:1.04rem;line-height:1.48;border-left:3px solid var(--red)}ol,ul{margin:10px 0;padding-left:1.35em}li+li{margin-top:6px}
+strong{font-weight:680}a{color:var(--dark);text-underline-offset:3px;font-weight:630;overflow-wrap:anywhere}
+section,details,article{background:white;border:1px solid var(--border);border-radius:14px;padding:clamp(15px,3vw,24px);margin-bottom:14px;min-width:0}details{padding:14px 18px;font-size:.95rem}summary{cursor:pointer;font-weight:670}details[open] summary{margin-bottom:11px}details:last-child{margin-bottom:0}details details{background:#fafafb;margin:10px 0 0}details p+details{margin-top:12px}.note,.result{background:var(--rose);color:var(--ink);border-radius:10px;padding:13px 15px;margin-top:12px}.note strong{color:var(--dark)}
+.flex,.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.actions{margin-top:15px}.grid,.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 18px}.grid>*{min-width:0}.grid>article{margin:0}.grid>.wide,.wide{grid-column:1/-1}
+input,textarea,select,button{font:inherit;color:inherit}input,select,textarea{width:100%;margin:5px 0 0;padding:10px 12px;border:1px solid #b6b8bf;border-radius:8px;background:#fff;line-height:1.42;min-width:0;font-size:16px;font-weight:410}textarea{display:block;resize:vertical;min-height:84px}label{display:block;font-weight:640;font-size:.92rem;margin:10px 0 0}.grid>label{margin-top:3px}input[type=checkbox]{width:19px;height:19px;flex-shrink:0;accent-color:var(--red);margin:2px 0 0}.box,.row{display:flex;align-items:flex-start;gap:9px;cursor:pointer;font-size:.96rem;font-weight:450}.box b{font-weight:670}
+:focus-visible{outline:3px solid #75203d;outline-offset:3px}button,.button{background:white;border:1px solid #c9cbd1;padding:10px 14px;border-radius:9px;cursor:pointer;font-weight:655;font-size:.91rem;line-height:1.3;min-height:42px;text-decoration:none}button:hover,.button:hover{border-color:var(--red);color:var(--dark)}button.chosen,button[aria-pressed=true],button.red,.button.red{background:var(--red);color:white;border-color:var(--red)}button.red:hover{background:var(--dark)}button:disabled{opacity:.52;cursor:default}button.mini{font-size:.82rem;padding:7px 12px;min-height:34px}button.ghost{color:var(--dark);border-color:#f1d8da}.sources{font-size:.925rem}.sources h3{margin-top:1.2em}.sources p{margin-bottom:12px}
+.output,output{display:block;font-size:.94rem;color:var(--ink);font-weight:650;margin-top:7px;font-variant-numeric:tabular-nums}.count{font-size:.84rem;margin-top:4px;color:var(--muted);font-weight:570}.over,.issue,.redtext{color:var(--red);font-weight:700}.fixed{font-variant-numeric:tabular-nums} .cardtag{display:inline-block;background:var(--rose);padding:.14em .55em;border-radius:5px;color:var(--dark);margin-right:.45em;font-weight:750}.ref{font-weight:720;color:var(--red);margin-right:5px}
+.terms{font-size:.86rem;color:var(--muted);margin:14px 0 0}.rows{border-top:1px solid var(--border);margin-top:14px}.record{display:grid;grid-template-columns:34px minmax(0,1fr) minmax(135px,28%);gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid var(--border)}.record label,.record select{margin:0}.record small{color:var(--muted);display:block;font-size:.84rem}.record select{padding:9px;font-size:.94rem}.record strong:nth-child(1){color:var(--red)}.under{margin:12px 0}.tip{font-size:.9rem;margin-top:15px}
+[hidden]{display:none!important}.chosen{font-weight:670}#choose{gap:6px;margin:15px 0}#choose button{padding:8px 11px;min-width:44px}#fields label:last-child{grid-column:1/-1}#fields label{margin:0}#stat{font-size:1.08rem;line-height:1.3}#checkOut{font-size:.95rem;margin-bottom:12px;border:1px solid var(--border);padding:14px 17px;border-radius:10px;background:#fafafb}#checkOut.issue{color:var(--dark);background:var(--rose);border-color:#f6cbcf;font-weight:460}#checkOut div{margin-top:3px}.time{font-size:1.85rem;font-variant-numeric:tabular-nums;letter-spacing:-.04em;font-weight:730;line-height:1.02;min-width:88px;margin:0 8px 0 0}
+.creative{background:#fafafb;padding:12px;border-radius:10px;align-self:start;min-width:0}.creative figure{position:relative;margin:0;overflow:hidden;border-radius:8px}.creative img{display:block;width:100%;height:auto}.creative strong{position:absolute;left:8%;top:8%;width:82%;font-size:clamp(1rem,3.8vw,1.58rem);letter-spacing:-.025em;line-height:1.09;color:#2d313f}.creative figure.small strong{top:12%;width:39%;left:5%;font-size:clamp(.84rem,2.1vw,1.08rem)}.creative .msg{color:var(--ink);margin:12px 0}.creative .cta{font-size:.9rem;color:var(--dark);font-weight:720}.creative .flex{margin-bottom:10px}.proport{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+.list span{display:block}.list{background:white;border-radius:10px;border:1px solid var(--border);padding:12px 16px}.list+.list{margin-top:12px}.sep{margin-top:20px;border-top:1px solid var(--border);padding-top:18px}.sm{font-size:.9rem}.calc{border-collapse:collapse;min-width:100%;margin:15px 0}.calc td,.calc th{border-bottom:1px solid var(--border);text-align:left;padding:8px 10px 7px 0;vertical-align:top}.calc td{font-variant-numeric:tabular-nums}.calc th{font-size:.9rem;color:var(--dark)}
+@media(max-width:590px){:root{font-size:14.5px}.grid,.fields{grid-template-columns:1fr;gap:10px}header{margin-bottom:16px}.record{grid-template-columns:28px 1fr}.record label{grid-column:2}.record select{font-size:16px}.actions{gap:8px}details{padding:13px}.lablinks{display:flex;flex-direction:column}.creative strong{font-size:clamp(1.08rem,6vw,1.45rem)}.creative figure.small strong{font-size:clamp(.87rem,3.6vw,1.04rem)}.calc{font-size:.92rem}button,.button{padding:10px 12px}.ref{margin-right:2px}}
+@media print{body{background:white}button,.button,.noprint{display:none!important}details,article,section{break-inside:avoid}main{padding:0}input,textarea{padding:4px}}
+
+</style></head>
+<body><main><header><small>04 · Vibe coding &nbsp; / &nbsp; 14 dic 2026</small><h1>Comprobador de campañas</h1><p>Edita los diez registros de aula y exporta la revisión del lote. El comprobador no carga datos en Marketing Cloud ni aprueba contenidos.</p></header>
+<details><summary>Consultar las reglas exactas del lote de prueba</summary><p class="sm">Reglas sintéticas de aula. Corte fijo 2026-12-14, inclusive. Los campos siguen el orden de la cabecera. ID fijo. El resto es editable. Recorta espacios al principio y al final. Respeta las mayúsculas indicadas. Acumula todos los códigos de cada fila en el orden que sigue.</p><p class="sm">Tabla exacta de público, canal, destino y fuente</p><p class="sm">USU | Redes | GUIA | W1</p><p class="sm">PRO | Correo | KIT | W2</p><p class="sm">RED | Formacion | FICHA | F1</p><p class="sm">PUBLICO si el público es desconocido o vacío. Solo si se reconoce, CANAL por canal distinto y RUTA por destino distinto, incluidos vacíos. FUENTE si falta el identificador de fuente o, para público conocido, si es distinto del exigido por público. Una sola incidencia por cada campo.</p><p class="sm">DUENO si falta Responsable. VERSION si no es una v minúscula y un entero positivo sin ceros iniciales. FECHA si falta, si no es fecha gregoriana real o si no se ajusta a AAAA-MM-DD. CADUCA si es fecha válida anterior al corte. MENSAJE si el texto está vacío.</p><p class="sm">Cualquier código produce «Corregir». Sin códigos, «Revisión humana pendiente». Cuenta filas, no incidencias. No hay estado aprobado ni función de envío. La fecha es el límite simulado de revisión del activo. No es una fecha de caducidad de un medicamento.</p></details><details class="sources"><summary>Abrir las fuentes para verificar M3 y M10</summary><p>Fichas resumidas al 13 de diciembre de 2026. Abre el original para verificar el pasaje y la versión.</p><div id="srcF1"><h3><span class="ref">F1</span><a href="https://cima.aemps.es/cima/dochtml/ft/1201434/FT_1201434.html" target="_blank" rel="noopener noreferrer">AEMPS · Fetcroja, ficha técnica ↗</a></h3><p>Apartado 4.1 consultado. Cefiderocol, infecciones por microorganismos gramnegativos aerobios en adultos con opciones terapéuticas limitadas. Revisar la versión antes de cada reutilización.</p></div><div id="srcF2"><h3><span class="ref">F2</span><a href="https://www.ema.europa.eu/en/medicines/human/variation/fetcroja" target="_blank" rel="noopener noreferrer">EMA · Variación de Fetcroja ↗</a></h3><p>VR-0000347573. Dictamen favorable del CHMP del 10 dic, publicado el 11 dic 2026. Propone extender la indicación a población pediátrica desde el nacimiento. El texto remite a una decisión posterior de la Comisión.</p></div><div id="srcW1"><h3><span class="ref">W1</span><a href="https://cloud.tetocaporsalud.es/usuarias/inicio" target="_blank" rel="noopener noreferrer">Te Toca · Recorrido para usuarias ↗</a></h3><p>Menú de la guía de autoexploración, acceso a contenido educativo y bloque de expertas. La versión consultada muestra seis perfiles. No documenta contratos ni datos de audiencia.</p></div><div id="srcW2"><h3><span class="ref">W2</span><a href="https://cloud.tetocaporsalud.es/profesionales/inicio" target="_blank" rel="noopener noreferrer">Te Toca · Recorrido profesional ↗</a></h3><p>Página de campaña para profesionales. Menciona a mujeres de 40 a 65 años y describe un kit de consulta con folletos. La solicitud y la suscripción son acciones distintas. Indica unidades limitadas.</p></div></details><section><h2>Diez piezas antes de la carga</h2><p>Edita la fila seleccionada. Cambia un solo dato y observa la diferencia. Los valores que ves son de aula. Se comprueba cada dato contra un corte fijo del 14/12/2026.</p><output id="stat" role="status"></output><div class="flex" id="choose"></div><div id="checkOut" role="status"></div><div class="fields" id="fields"></div><div class="actions"><button id="export" class="red">Descargar la revisión en CSV</button><button id="undo">Restaurar esta fila</button><button id="reset">Restaurar el lote</button></div><div id="confirm" class="note" hidden>Se perderán los cambios de las diez filas. <button id="yes">Restaurar</button> <button id="no">Cancelar</button></div></section><section><h2>Pruebas que conviene repetir</h2><ol><li><b>Sustituid el destino de M1 por GUIA.</b> ¿Cambia solo el estado de M1 y se recalcula el número de filas?</li><li><b>En M2 añadid W2 y después Marca, de uno en uno.</b> ¿Sigue pendiente la segunda incidencia cuando corregís la primera?</li><li><b>En M8 probad 2026-12-13, 2026-12-14 y 2027-02-30.</b> ¿Distingue una fecha vencida, el propio día de corte y una fecha imposible?</li><li><b>Leed M3 y M10 aunque no veáis incidencias. Abrid F1, F2 y W2.</b> ¿Qué afirmación supera las comprobaciones del programa sin tener apoyo suficiente?</li></ol><div class="actions"><button type="button" class="ghost" data-show="sol" data-on="Comparar con las sumas de control" data-off="Ocultar las sumas" aria-controls="sol" aria-expanded="false">Comparar con las sumas de control</button></div><div class="note " id="sol" hidden><strong>Al empezar</strong><p>7 filas con 9 incidencias. 3 filas requieren revisión humana. Al corregir M1 y M2 deben quedar 5 filas con 6 incidencias. En M8 comprueba CADUCA, revisión humana y FECHA en ese orden.</p><p>M3 anuncia un cambio a la red que los documentos no acreditan. M10 promete 24 horas cuando W2 advierte sobre unidades limitadas. Son cuestiones de contenido.</p></div><label for="eval">Qué no se puede aprobar con una regla<textarea rows="3" id="eval" data-label="Qué no se puede aprobar con una regla" placeholder="Escribe una corrección para M3 y otra para M10, indicando qué prueba falta." autocomplete="off"></textarea></label></section>
+<footer><div class="actions"><button type="button" class="red" id="record">Descargar mi práctica</button></div><p class="terms">Práctica local con datos ficticios. Guarda tu trabajo antes de cerrar o recargar. No se envían respuestas ni se llama a un modelo de IA.</p></footer></main>
+<script>"use strict";
+const get=id=>document.getElementById(id);
+const many=s=>Array.from(document.querySelectorAll(s));
+const text=(id,value)=>{get(id).textContent=String(value)};
+const read=id=>get(id).value.trim();
+const words=v=>v.trim()?v.trim().split(/\s+/u).length:0;
+const chars=v=>Array.from(v).length;
+const fmt=(n,d=1)=>n.toLocaleString('es-ES',{maximumFractionDigits:d});
+const key='shionogi-ia-20261214-'+location.pathname.split('/').pop();
+const inputs=()=>many('[data-label]');
+const readValues=()=>Object.fromEntries(inputs().map(el=>[el.id,el.type==='checkbox'?el.checked:el.value]));
+function saveFields(){try{sessionStorage.setItem(key,JSON.stringify(readValues()))}catch(e){}}
+function restoreFields(){try{const v=JSON.parse(sessionStorage.getItem(key)||'{}');inputs().forEach(el=>{if(Object.hasOwn(v,el.id)){if(el.type==='checkbox')el.checked=!!v[el.id];else el.value=v[el.id]}})}catch(e){}}
+function saveText(s,fn){const b=new Blob(['\ufeff',s],{type:fn.endsWith('.csv')?'text/csv;charset=utf-8':'text/plain;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=fn;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},5000)}
+function record(){
+ const lines=[document.title,'Práctica con información pública y datos de aula · 14 de diciembre de 2026',''];
+ inputs().forEach(el=>{let v=el.type==='checkbox'?(el.checked?'Sí':'No'):el.value.trim();if(el.tagName==='SELECT'&&v)v=el.selectedOptions[0].textContent;lines.push(el.dataset.label+'\n'+(v||'Sin respuesta'))});
+ many('[data-summary]').forEach(el=>{if(el.textContent.trim())lines.push(el.dataset.summary+'\n'+el.textContent.trim())});
+ saveText(lines.join('\n\n'),location.pathname.split('/').pop().split('.')[0]+'-mi-practica.txt');
+}
+function counts(){
+ many('[data-limit]').forEach(el=>{const value=el.value.trim(),type=el.dataset.mode==='chars',used=type?chars(value):words(value),max=Number(el.dataset.limit),o=get(el.id+'Cnt');o.textContent=used+' / '+max+(type?' caracteres':' palabras');o.classList.toggle('over',used>max);el.setAttribute('aria-invalid',String(used>max))});
+}
+restoreFields();counts();
+document.addEventListener('input',()=>{saveFields();counts()});
+document.addEventListener('change',saveFields);
+if(get('record'))get('record').addEventListener('click',record);
+many('[data-show]').forEach(el=>{el.addEventListener('click',()=>{const t=get(el.dataset.show);t.hidden=!t.hidden;el.setAttribute('aria-expanded',String(!t.hidden));el.textContent=t.hidden?el.dataset.on:el.dataset.off})});
+function fill(id,v){get(id).value=v}
+function press(b,on){get(b).setAttribute('aria-pressed',String(!!on))}
+
+
+const book={"records":[["M1","USU","Redes","KIT","W1","Marca","v2","2027-01-31","Consulta la guía en privado."],["M2","PRO","Correo","KIT","","","v1","2027-01-31","Ofrece el kit en consulta."],["M3","RED","Formacion","FICHA","F1","Hospitales","v3","2027-01-15","La actualización pediátrica ya está aprobada para la red."],["M4","USU","Redes","GUIA","W1","Marca","v3","2026-12-13","Ensaya tu primera frase."],["M5","PRO","Correo","KIT","W1","Marca","v1","2027-02-01","Consulta qué incluye el kit."],["M6","RED","Redes","FICHA","F1","Hospitales","v2","2027-03-01","Verifica la ficha vigente."],["M7","USU","Redes","GUIA","W1","Marca","v0","2027-02-30","Abre la guía."],["M8","USU","Redes","GUIA","W1","Marca","v2","2026-12-14","Prepara tu conversación en privado."],["M9","PRO","Correo","KIT","W2","Marca","v3","2027-01-31",""],["M10","PRO","Correo","KIT","W2","Marca","v1","2027-01-31","Pide el kit. Envío garantizado en 24 horas."]],"columns":["ID","Publico","Canal","Destino","Fuente","Responsable","Version","RevisionHasta","Mensaje"]};
+const rows0=book.records.map(r=>r.slice());let rows=rows0.map(r=>r.slice()),chosen=0;
+const mapping={USU:['Redes','GUIA','W1'],PRO:['Correo','KIT','W2'],RED:['Formacion','FICHA','F1']};
+const codes={PUBLICO:'Usa USU, PRO o RED.',CANAL:'El canal no corresponde al público.',RUTA:'El destino no corresponde al público.',FUENTE:'Falta la fuente o no coincide con la ruta del público.',DUENO:'Indica quién revisará el contenido.',VERSION:'Usa una v y un entero positivo sin ceros iniciales.',FECHA:'La fecha debe existir y escribirse como AAAA-MM-DD.',CADUCA:'La revisión vence antes del 14 de diciembre de 2026.',MENSAJE:'Falta la frase que hay que revisar.'};
+function issues(row){
+ const [id,p,c,d,f,o,v,date,m]=row.map(x=>x.trim());
+ const out=[], target=Object.prototype.hasOwnProperty.call(mapping,p)?mapping[p]:null;
+ if(!target)out.push('PUBLICO');
+ else{if(c!==target[0])out.push('CANAL');if(d!==target[1])out.push('RUTA')}
+ if(!f||target&&f!==target[2])out.push('FUENTE');
+ if(!o)out.push('DUENO');if(!/^v[1-9]\d*$/.test(v))out.push('VERSION');
+ let valid=false;
+ if(/^\d{4}-\d{2}-\d{2}$/.test(date)&&date.slice(0,4)!=='0000'){
+ const day=new Date(date+'T00:00:00Z');
+ valid=Number.isFinite(day.getTime())&&day.toISOString().slice(0,10)===date;
+ }
+ if(!valid)out.push('FECHA');else if(date<'2026-12-14')out.push('CADUCA');
+ if(!m)out.push('MENSAJE');return out;
+}
+const statusText=r=>issues(r).length?'Corregir':'Revisión humana pendiente';
+function compute(){
+ let bad=rows.filter(r=>issues(r).length).length;
+ const q=rows.reduce((n,r)=>n+issues(r).length,0);
+ get('stat').textContent=bad+' para corregir · '+(rows.length-bad)+' en revisión humana · '+q+' incidencias';
+ const out=get('checkOut');out.replaceChildren();
+ const r=rows[chosen],errors=issues(r),b=document.createElement('strong');
+ b.textContent=r[0]+' · '+statusText(r);out.append(b);out.classList.toggle('issue',!!errors.length);
+ errors.forEach(code=>{const el=document.createElement('div');el.textContent=code+' · '+codes[code];out.append(el)});
+ if(!errors.length){const d=document.createElement('div');d.textContent='Verificad la frase en el original antes de continuar. Este resultado no aprueba la pieza.';out.append(d)}
+ many('#choose button').forEach((btn,i)=>{
+ btn.classList.toggle('chosen',i===chosen);btn.setAttribute('aria-pressed',String(i===chosen));btn.setAttribute('aria-label',rows[i][0]+' · '+statusText(rows[i]));
+ });
+}
+function editRow(n){
+ chosen=n;
+ const dest=get('fields');dest.replaceChildren();
+ const names=['ID','Público','Canal','Destino','Fuente','Responsable','Versión','Revisar hasta','Mensaje'];
+ for(let i=1;i<book.columns.length;i++){
+ const one=document.createElement('label');one.textContent=names[i];
+ const field=document.createElement('input');field.type='text';field.id='c'+i;
+ field.autocomplete='off';field.value=rows[n][i];
+ field.addEventListener('input',()=>{rows[n][i]=field.value;compute()});
+ one.append(field);dest.append(one);
+ }
+ compute()
+}
+rows.forEach((r,n)=>{let b=document.createElement('button');b.type='button';b.textContent=r[0];b.addEventListener('click',()=>editRow(n));get('choose').appendChild(b)});
+editRow(0);
+function csvCell(s){s=String(s).trim();return '"'+(/^[=+\-@\t\r\n]/.test(s)?"'":"")+s.replace(/"/g,'""')+'"'}
+function export4(){
+ const csv=[book.columns.concat(['Estado','Incidencias']),...rows.map(r=>r.concat([statusText(r),issues(r).join(' | ')]))];
+ saveText(csv.map(t=>t.map(csvCell).join(';')).join('\n'),'04_Revision_simulada.csv');
+}
+
+get('export').onclick=export4;get('reset').onclick=()=>get('confirm').hidden=false;
+get('no').onclick=()=>get('confirm').hidden=true;
+get('yes').onclick=()=>{rows=rows0.map(r=>r.slice());editRow(0);get('confirm').hidden=true;stash()};
+get('undo').onclick=()=>{rows[chosen]=rows0[chosen].slice();editRow(chosen);stash()};
+function stash(){try{sessionStorage.setItem(key+'-rows',JSON.stringify({rows,chosen}))}catch(e){}}
+try{const old=JSON.parse(sessionStorage.getItem(key+'-rows')||'null');if(old&&Array.isArray(old.rows)&&old.rows.length===10&&old.rows.every((r,i)=>r.length===9&&r[0]===rows0[i][0]&&r.every(k=>typeof k==='string'))){rows=old.rows;editRow(Math.max(0,Math.min(9,old.chosen)))}}catch(e){}
+get('fields').addEventListener('input',stash);get('choose').addEventListener('click',stash);
+
+</script></body></html>

@@ -1,0 +1,25 @@
+Corte del 13/12/2026. Resúmenes de lectura y enlaces de comprobación. No contienen un protocolo hospitalario ni una versión de un material aprobada internamente.
+
+[F1] AEMPS · Fetcroja, ficha técnica
+Apartado 4.1 consultado. Cefiderocol, infecciones por microorganismos gramnegativos aerobios en adultos con opciones terapéuticas limitadas. Revisar la versión antes de cada reutilización.
+https://cima.aemps.es/cima/dochtml/ft/1201434/FT_1201434.html
+
+[F2] EMA · Variación de Fetcroja
+VR-0000347573. Dictamen favorable del CHMP del 10 dic, publicado el 11 dic 2026. Propone extender la indicación a población pediátrica desde el nacimiento. El texto remite a una decisión posterior de la Comisión.
+https://www.ema.europa.eu/en/medicines/human/variation/fetcroja
+
+[F3] EMA · EPAR de Fetcroja
+Informe público europeo. En el corte consultado el resumen describe el ámbito en adultos. Distinguir este documento del dictamen de variación.
+https://www.ema.europa.eu/en/medicines/human/EPAR/fetcroja
+
+[F4] AEMPS · Informe de posicionamiento de Fetcroja
+Informe publicado el 12 ene 2023 según la portada. Sirve de contexto nacional histórico. Su título automático en un buscador puede ser engañoso. No acredita la política de un hospital.
+https://www.aemps.gob.es/medicamentosUsoHumano/informesPublicos/docs/2023/IPT-087-2023-Fetcroja.pdf#page=1
+
+[F5] PRAN · Equipos PROA hospitalarios
+Norma de certificación publicada el 8 feb 2023. Aporta contexto organizativo y estándares para programas de optimización del uso de antibióticos. No da el protocolo local de un centro.
+https://resistenciaantibioticos.es/es/publicaciones/norma-para-la-certificacion-de-los-equipos-proa-hospitalarios
+
+[F8] Comisión Europea · Registro de Fetcroja
+Punto de revisión para resolver una posible decisión de la Comisión y sus anexos. Se debe localizar el acto concreto antes de modificar el material.
+https://ec.europa.eu/health/documents/community-register/html/h1434.htm

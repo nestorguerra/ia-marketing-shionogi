@@ -1,0 +1,5 @@
+Exportación sintética. Filas de piezas públicas, no de personas. Cada visita al recurso cuenta a lo sumo una vez dentro de la sesión. Las creatividades se distribuyeron en franjas y audiencias distintas. No hubo asignación aleatoria.
+pieza;impresiones;clics_enlace;sesiones_llegada;sesiones_con_clic_guia
+A_pregunta;8000;320;280;42
+B_frase;6000;180;160;32
+No hay confirmación de descargas ni datos de resultados sanitarios.

@@ -1,0 +1,19 @@
+Preparad una prueba con datos de aula
+
+Elegid un encargo concreto del taller y trabajad con un chat vacío de Copilot en el entorno autorizado. Mantened fuera del ejercicio los presupuestos, perfiles y planes reales.
+
+Escribid seis líneas.
+1. Decisión. ¿Qué debe poder decidir otra persona al terminar?
+2. Audiencia. ¿A quién se dirige el texto y en qué canal?
+3. Material. ¿Con qué identificadores puede trabajar la IA?
+4. Límites. ¿Qué inferencia debe detener o dejar pendiente?
+5. Salida. ¿Qué formato y extensión se pueden revisar?
+6. Comprobación. ¿Qué texto original abrirá otra persona?
+
+Prompt para Copilot
+
+Actúa como editor de un brief de Marketing para España. Trabaja únicamente con el encargo de práctica que incluyo a continuación. Primero hazme una sola pregunta sobre el dato ausente que más afecta a la decisión. Espera a que responda. Después reescribe el encargo en seis líneas con decisión, público y canal, fuentes permitidas, límite, salida y prueba de aceptación. Mantén entre corchetes lo que falte. No propongas acciones externas ni generes piezas finales.
+
+Ejemplo de entrada simulada
+
+El lunes, Marketing quiere saber si cambia su calendario al conocer una noticia sobre la reserva estratégica española. Solo disponemos de fichas de fuentes públicas. Dirección necesita una alerta de hasta 90 palabras con una pregunta para Acceso. Evita atribuir una compra sin identificar el expediente y un acto concreto.

@@ -1,0 +1,15 @@
+IA aplicada al marketing · Shionogi España · 14 de diciembre de 2026
+Néstor Guerra · NCompany
+
+Descomprime el paquete completo y abre index.html en un navegador de escritorio. Los laboratorios y los ejemplos funcionan en local. La guía está en descargas. Los documentos y los prompts de cada caso se encuentran en su carpeta de materiales.
+
+1. Abre comparar.html para la prueba X/Y. La primera pasada se hace sin IA.
+2. En la web, elige una dinámica. En Guía tienes la secuencia por minutos. En Prompts puedes copiar la instrucción o la instrucción con los archivos del ejercicio.
+3. En NotebookLM separa las fuentes. En Copilot usa un chat nuevo al retirar una fuente. Si el navegador bloquea algún archivo en local, abre la carpeta de la dinámica y los TXT directamente.
+4. Abre el HTML del laboratorio para practicar sin conexión a una IA. Descarga tu hoja antes de cambiar de pestaña del curso. No se envían respuestas. El progreso de las casillas queda en tu navegador si lo permite.
+5. Al final vuelve a comparar.html y resuelve con IA la otra tarea. Incluye el tiempo de revisión. La guía contiene las pautas para contrastar las respuestas.
+
+Los datos de campaña, peticiones, entrevistas, perfiles y mensajes son ficticios. Los nombres de productos y las páginas públicas se usan para ejercitar la verificación documental a fecha de 13 de diciembre de 2026. Estos materiales no son una recomendación sanitaria ni una pieza aprobada. No uses datos internos ni datos personales. Revisa siempre los originales vigentes y los procedimientos aplicables.
+
+Las fuentes públicas y las herramientas de terceros necesitan conexión y un entorno autorizado. La web y los laboratorios funcionan con los archivos del taller.
+https://nestorguerra.github.io/ia-marketing-shionogi/

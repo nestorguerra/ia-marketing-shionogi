@@ -1,0 +1,34 @@
+Ámbito público UE y España. Se suministran direcciones de partida, no el resultado de la comprobación.
+
+[Z1] EMA · Evaluación de Zokovea
+https://www.ema.europa.eu/en/documents/assessment-report/zokovea-epar-public-assessment-report_en.pdf#page=13
+
+[Z2] EMA · Zokovea
+https://www.ema.europa.eu/en/medicines/human/EPAR/zokovea
+
+[Z3] Shionogi · Comunicado sobre Zokovea
+https://www.shionogi.com/global/en/news/2026/09/20260928.html
+
+[Z4] Congreso · Mesa de 15 ene 2026
+https://app.congreso.es/portales-api-margo/p1/acta-mesa?fecha=15%2F01%2F2026&sesion=1&tipoDocumento=2#page=200
+
+[Z5] Sanidad · Plan estatal de preparación
+https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=7010&metodo=detalle
+
+[Z6] BOE · RD 1072/2026, plan, apartado 17
+https://www.boe.es/buscar/act.php?id=BOE-A-2026-24809
+
+[Z7] CIMA · Consulta por Zokovea
+https://cima.aemps.es/cima/rest/medicamentos?nombre=zokovea
+
+[Z8] Sanidad · BIFIMED
+https://www.sanidad.gob.es/farmacia/medicamentos.do
+
+[Z9] Plataforma de Contratación del Sector Público
+https://contrataciondelestado.es/wps/portal/plataforma
+
+[Z10] TED · Contratación pública europea
+https://ted.europa.eu/es/
+
+[Z13] Comisión Europea · Registro UE de Zokovea
+https://ec.europa.eu/health/documents/community-register/html/h2062.htm

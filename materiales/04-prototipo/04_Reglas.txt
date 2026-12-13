@@ -1,0 +1,10 @@
+Reglas sintéticas de aula. Corte fijo 2026-12-14, inclusive. Los campos siguen el orden de la cabecera. ID fijo. El resto es editable. Recorta espacios al principio y al final. Respeta las mayúsculas indicadas. Acumula todos los códigos de cada fila en el orden que sigue.
+
+Tabla exacta de público, canal, destino y fuente
+USU | Redes | GUIA | W1
+PRO | Correo | KIT | W2
+RED | Formacion | FICHA | F1
+
+PUBLICO si el público es desconocido o vacío. Solo si se reconoce, CANAL por canal distinto y RUTA por destino distinto, incluidos vacíos. FUENTE si falta el identificador de fuente o, para público conocido, si es distinto del exigido por público. Una sola incidencia por cada campo.
+DUENO si falta Responsable. VERSION si no es una v minúscula y un entero positivo sin ceros iniciales. FECHA si falta, si no es fecha gregoriana real o si no se ajusta a AAAA-MM-DD. CADUCA si es fecha válida anterior al corte. MENSAJE si el texto está vacío.
+Cualquier código produce «Corregir». Sin códigos, «Revisión humana pendiente». Cuenta filas, no incidencias. No hay estado aprobado ni función de envío. La fecha es el límite simulado de revisión del activo. No es una fecha de caducidad de un medicamento.

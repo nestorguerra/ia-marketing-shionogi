@@ -1,0 +1,1 @@
+Revisa únicamente el tratamiento de fechas del prototipo anterior. Explica las tres entradas de prueba de M8 y el resultado que esperas en cada una. Si hay un error, propón el menor cambio posible. Conserva la igualdad con la fecha de corte. Vuelve a enumerar las diez salidas esperadas y señala qué hay que probar en un navegador.
