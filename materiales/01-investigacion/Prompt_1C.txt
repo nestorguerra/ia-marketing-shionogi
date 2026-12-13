@@ -1,1 +1,7 @@
-Usa la matriz que acabamos de auditar. Escribe una alerta interna en español de hasta 90 palabras. Incluye hecho nuevo, consecuencia concreta para el calendario, afirmación que evitamos y pregunta pendiente. Conserva los identificadores de fuente. Separa al final una regla de vigilancia con consulta literal, organismo, periodicidad, responsable propuesto, disparador, prueba mínima para escalar y qué haremos si solo hay una noticia repetida. No actives alertas ni hagas envíos.
+Para el caso de «Te Toca», investiga cómo otras campañas llevan desde una publicación en redes hasta una guía. Nuestro público de práctica son mujeres de 40 a 65 años en España. El punto de llegada es https://cloud.tetocaporsalud.es/usuarias/inicio
+
+Encuentra hasta tres campañas de salud íntima femenina o menopausia en España entre enero de 2024 y el 13 de diciembre de 2026. Revisa piezas originales de redes y sus páginas de destino. Da prioridad a campañas que permitan reconstruir el recorrido completo.
+
+Compara en una tabla la frase que invita a actuar, dónde aparece el enlace, qué encuentra la usuaria al abrirlo y si hay algún paso adicional. Incluye fecha y enlaces comprobables. Si la ruta no es visible, señala dónde se pierde.
+
+Redacta dos invitaciones breves para probar con la misma imagen, una directa y otra en forma de pregunta. Identifícalas como borradores. Sugiere cómo medirías las visitas a la guía sin atribuir resultados a las campañas estudiadas. No des consejos médicos.

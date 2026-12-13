@@ -1,1 +1,3 @@
-Revisa únicamente el tratamiento de fechas del prototipo anterior. Explica las tres entradas de prueba de M8 y el resultado que esperas en cada una. Si hay un error, propón el menor cambio posible. Conserva la igualdad con la fecha de corte. Vuelve a enumerar las diez salidas esperadas y señala qué hay que probar en un navegador.
+La reunión cambia de hora. Retrasa exactamente 30 minutos todas las actividades, incluido el almuerzo y el cierre. La sesión debe empezar a las 09:30 y terminar a las 15:00, hora de Madrid. Ajusta la cabecera, el programa y la confirmación. Mantén la fecha, el aforo de 28 y el hotel pendiente.
+
+Explica brevemente cómo has evitado que un horario antiguo pueda quedar visible. Conserva los controles de privacidad y la inscripción simulada. Devuelve la página completa para probarla de nuevo. No publiques ni envíes nada.

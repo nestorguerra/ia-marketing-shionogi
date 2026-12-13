@@ -1,9 +1,0 @@
-SEÑALES SINTÉTICAS. No son testimonios ni una muestra de mercado.
-S1 | Instagram · IG17 | Una usuaria pregunta cómo plantear el tema sin explicar su historia en público.
-S2 | Facebook · FB04 | Se pide un enlace que se pueda consultar en privado antes de la cita.
-S3 | Pódcast · AU09 | La presentadora ensaya una frase sencilla para empezar la conversación.
-S4 | Red social · AU09 | Un perfil reproduce el mismo fragmento del pódcast y enlaza el original.
-S5 | Sesión profesional · R03 | Se pide una fórmula para ofrecer el material sin presuponer interés.
-S6 | Red · R11 | Dos personas del equipo creen que convendría un vídeo largo. No entregan datos de visualización.
-S7 | Archivo editorial · A02 | Dos temas ya utilizados en el ejercicio son hacer una lista de preguntas y llevar una libreta a consulta.
-S8 | Web · R17 | Una profesional pregunta si pedir el kit equivale a suscribirse a una lista de correo.

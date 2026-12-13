@@ -14,7 +14,6 @@
     file: '<path d="M6 3h8l4 4v14H6zM14 3v5h5M9 12h6m-6 4h6"/>',
     download: '<path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/>',
     copy: '<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V4H4v12h4"/>',
-    flask: '<path d="M9 3h6m-5 0v7l-5 8c-.8 1.3.1 3 1.7 3h10.6c1.6 0 2.5-1.7 1.7-3l-5-8V3M8 15h8"/>',
     external: '<path d="M13 4h7v7m0-7-8 8m6 2v6H4V6h6"/>',
     eye: '<path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.8"/>',
     play: '<polygon points="6,4 20,12 6,20" fill="currentColor" stroke="none"/>',
@@ -31,23 +30,23 @@
   const tabNames = [
     ['guia', 'Guía paso a paso'],
     ['prompt', 'Prompts'],
-    ['recursos', 'Recursos'],
-    ['laboratorio', 'Laboratorio']
+    ['recursos', 'Recursos']
   ];
 
-  const kit = (location.protocol==='file:'?'https://nestorguerra.github.io/ia-marketing-shionogi/':'')+'descargas/Taller-IA-Marketing-Shionogi.zip';
-  const pb = 'descargas/Guia-IA-Marketing-Shionogi.pdf';
+  const revision = location.protocol === 'file:' ? '' : '?v=20261214.5';
+  const kit = (location.protocol==='file:'?'https://nestorguerra.github.io/ia-marketing-shionogi/':'')+'descargas/Taller-IA-Marketing-Shionogi.zip' + revision;
+  const pb = 'descargas/Guia-IA-Marketing-Shionogi.pdf' + revision;
   const picAlt = {
     hero: 'Dos profesionales revisan ideas y datos de una campaña en la mesa de trabajo.',
     research: 'Una profesional compara una fuente impresa con un documento en su ordenador.',
     notebook: 'Dos profesionales dialogan ante los micrófonos de un pódcast.',
-    agent: 'Dos integrantes del equipo hospitalario contrastan un documento.',
-    coding: 'Una profesional comprueba el informe de incidencias de un lote de prueba.',
+    agent: 'Dos profesionales de Marketing y Medical revisan en una tableta la propuesta de un evento.',
+    coding: 'Una profesional revisa la página de un evento en su portátil.',
     imagen: 'Prueba de color y formas de papel para un concepto visual de campaña.'
   };
   const toolShort = {
-    research:'Investigación',notebook:'Escucha digital',agent:'Equipo hospitalario',
-    coding:'Calidad de datos',imagen:'Dirección de arte'
+    research:'Investigación',notebook:'Propuesta de valor',agent:'Eventos',
+    coding:'Inscripciones',imagen:'Experiencia del paciente'
   };
   const trialURL='materiales/comparar.html';
   const PREVIEW_EXTS = new Set(['TXT', 'MD', 'JSON', 'CSV']);
@@ -84,9 +83,9 @@
   const isPreviewable = kind => PREVIEW_EXTS.has(String(kind || '').toUpperCase());
 
   // =========================================================================
-  // Persistent State (backward compatible with original localStorage schema)
+  // Keep the new exercises separate from earlier progress.
   // =========================================================================
-  const saveKey = 'ia-marketing-shionogi-dic-2026';
+  const saveKey = 'ia-marketing-shionogi-dic-2026-v2';
   const stepsVersion = 2;
   let done = new Set();
   let last = null;
@@ -176,7 +175,7 @@
   async function fetchLocalFile(url) {
     if (fileCache.has(url)) return fileCache.get(url);
     if (location.protocol==='file:' && Object.prototype.hasOwnProperty.call(window.ARCHIVOS || {},url)) return window.ARCHIVOS[url];
-    const res = await fetch(url);
+    const res = await fetch(url + revision);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const text = await res.text();
     fileCache.set(url, text);
@@ -298,27 +297,25 @@
   // =========================================================================
   // Resource Row Renderer
   // =========================================================================
-  function renderResourceList(items, { copy = false } = {}) {
+  function renderResourceList(items) {
     return `<ul class="resource-list">${items.map(([label, url, kind]) => {
       const ext = /^https?:/.test(url);
+      const resourceURL = !ext && isPreviewable(kind) ? url + revision : url;
       const upperKind = String(kind || '').toUpperCase();
       const preview = !ext && isPreviewable(upperKind);
       const isHtmlOrPdf = !ext && ['HTML','PDF','PNG'].includes(upperKind);
-      const alreadyCopied = copy && copiedUrls.has(url);
 
       return `<li class="resource-row">
         <div class="resource-main">
           <span class="file-badge" data-ext="${e(upperKind)}">${e(kind)}</span>
           <div class="resource-link-title">
-            <a href="${e(url)}" ${ext || isHtmlOrPdf ? 'target="_blank" rel="noopener noreferrer"' : 'download'}>${e(label)}</a>
-            ${alreadyCopied ? `<span class="url-copied-pill">${icon('check')} Copiada en esta sesión</span>` : ''}
+            <a href="${e(resourceURL)}" ${ext || isHtmlOrPdf ? 'target="_blank" rel="noopener noreferrer"' : 'download'}>${e(label)}</a>
           </div>
         </div>
         <div class="resource-btns">
           ${preview ? `<button type="button" class="btn soft xs" data-preview-url="${e(url)}" data-preview-title="${e(label)}" data-preview-kind="${e(upperKind)}">${icon('eye')}<span>Ver y copiar</span></button>` : ''}
-          ${!ext ? `<a class="btn outline xs" href="${e(url)}" download aria-label="Descargar ${e(label)}" title="Descargar">${icon('download')}<span>${preview ? '' : 'Descargar'}</span></a>` : ''}
-          ${ext && !copy ? `<a class="btn outline xs" href="${e(url)}" target="_blank" rel="noopener noreferrer">${icon('external')}<span>Abrir</span></a>` : ''}
-          ${copy ? `<button type="button" class="btn ${alreadyCopied ? 'success-state' : 'outline'} xs" data-copy-url="${e(url)}">${icon(alreadyCopied ? 'check' : 'copy')}<span>${alreadyCopied ? 'Copiada' : 'Copiar URL'}</span></button>` : ''}
+          ${!ext ? `<a class="btn outline xs" href="${e(resourceURL)}" download aria-label="Descargar ${e(label)}" title="Descargar">${icon('download')}<span>${preview ? '' : 'Descargar'}</span></a>` : ''}
+          ${ext ? `<a class="btn outline xs" href="${e(url)}" target="_blank" rel="noopener noreferrer">${icon('external')}<span>Abrir</span></a>` : ''}
         </div>
       </li>`;
     }).join('')}</ul>`;
@@ -341,7 +338,7 @@
         <div class="hero-copy">
           <div class="hero-kicker">Lunes 14 de diciembre de 2026</div>
           <h1>IA aplicada <span>al marketing</span></h1>
-          <p class="hero-lead">Investiga una noticia, contrasta señales de audiencia y entrena a la red. Después prueba un validador y crea dos piezas de campaña.</p>
+          <p class="hero-lead">Investiga una campaña, compara productos y organiza un evento. Crea su página de inscripción y dibuja el recorrido del paciente.</p>
           <div class="hero-meta-row">
             <span>${icon('clock')} 10:00–14:00</span>
             <span>${icon('users')} Marketing · Shionogi España</span>
@@ -377,7 +374,7 @@
       ${allDone ? `<div class="complete-banner" role="status">
         <div>
           <strong>¡Has completado las 5 dinámicas del taller!</strong>
-          <p>Todos los prompts, referencias oficiales y laboratorios locales siguen disponibles para consulta y descarga.</p>
+          <p>Puedes volver a consultar los prompts y descargar la guía y los materiales.</p>
         </div>
         <a class="btn small complete-done" href="#materiales">${icon('download')}<span>Ir a materiales</span></a>
       </div>` : ''}
@@ -385,7 +382,7 @@
       <div class="section-head">
         <div>
           <h2>Contenido del curso</h2>
-          <p>Abre una dinámica para ver los pasos, copiar los prompts y probar el caso en el laboratorio.</p>
+          <p>Abre una dinámica para ver el encargo, seguir los pasos y copiar los prompts.</p>
         </div>
       </div>
 
@@ -432,8 +429,8 @@
 
       <section class="offline-strip">
         <div>
-          <h2>Todo el taller, también sin conexión</h2>
-          <p>Descarga el ZIP, descomprímelo y abre index.html. Incluye la guía, los archivos y los cinco laboratorios. Para usar la IA o verificar las fuentes necesitarás conexión y un entorno autorizado.</p>
+          <h2>Guía y materiales sin conexión</h2>
+          <p>Descarga el ZIP, descomprímelo y abre index.html. Podrás consultar la guía, los mapas y las fichas, y probar la página del evento. Las herramientas de IA y los enlaces externos requieren conexión.</p>
         </div>
         <div class="head-actions">
           ${downloads()}
@@ -522,7 +519,7 @@
         title: l.short,
         note: l.title,
         link: href(l, 'recursos'),
-        linkLabel: `Ver herramientas y referencias de la dinámica ${i + 1}`,
+        linkLabel: `Abrir recursos de la dinámica ${i + 1}`,
         files: l.files
       })),
       {
@@ -553,7 +550,7 @@
     if (!filtered.length) {
       return `<div class="empty-state">
         <strong>No hay archivos que coincidan con «${e(matQuery)}»</strong>
-        <p>Prueba con CSV, kit, escucha o prompt, o cambia el filtro.</p>
+        <p>Prueba con Senshio, evento o PDF, o cambia el filtro.</p>
       </div>`;
     }
 
@@ -582,7 +579,7 @@
       <div class="page-hero-bar">
         <div>
           <h1 class="page-title">Materiales del taller</h1>
-          <p class="page-lead">Puedes abrir y copiar los textos aquí o descargar todo el taller para trabajar sin conexión.</p>
+          <p class="page-lead">Elige una dinámica para ver sus archivos. Los prompts están dentro de cada ejercicio.</p>
         </div>
         <div class="head-actions">${downloads()}</div>
       </div>
@@ -595,7 +592,7 @@
         </div>
         <div class="materials-search">
           ${icon('search')}
-          <input type="search" id="materials-search-input" value="${e(matQuery)}" placeholder="Filtrar archivos (CSV, dossier, kit…)" aria-label="Filtrar archivos por nombre o formato">
+          <input type="search" id="materials-search-input" value="${e(matQuery)}" placeholder="Filtrar por nombre o formato" aria-label="Filtrar archivos por nombre o formato">
         </div>
       </div>
 
@@ -628,7 +625,7 @@
       </div>
       <div class="rail-safety">
         <strong>${icon('shield')} Datos de práctica</strong>
-        Utiliza solo material de aula y herramientas autorizadas. Deja fuera los datos personales, las fuentes privadas y las campañas reales.
+        ${e(l.safety)}
       </div>
     </aside>
     <details class="outline-mobile">
@@ -637,45 +634,109 @@
     </details>`;
   }
 
+  function notebookSources(l) {
+    const sourceRow = code => {
+      const row = l.sources[code];
+      const copied = copiedUrls.has(row.url);
+      const label = code + ' · ' + row.label;
+      return `<li class="nb-row">
+        <div class="nb-row-details">
+          <a class="nb-doc" href="${e(row.local || row.url)}" target="_blank" rel="noopener noreferrer">${e(label)}</a>
+          <span class="nb-credit">${e(row.by)}${row.original ? ` · <a href="${e(row.original)}" target="_blank" rel="noopener noreferrer">Original ↗</a>` : ''}</span>
+        </div>
+        <div class="nb-row-actions">
+          ${row.local ? `<a class="btn outline xs" href="${e(row.local)}" download aria-label="Descargar ${e(label)}">${icon('download')}<span>PDF</span></a>` : ''}
+          <button type="button" class="btn soft xs" data-copy-url="${e(row.url)}" aria-label="Copiar URL de ${e(label)}">${icon(copied ? 'check' : 'copy')}<span>${copied ? 'Copiada' : 'Copiar URL'}</span></button>
+        </div>
+      </li>`;
+    };
+    return `<section class="panel nb-tools">
+      <div class="panel-head"><h2>Herramientas</h2></div>
+      ${renderResourceList(l.tools)}
+    </section>
+    <div class="nb-intro">
+      <h2>Fuentes por cuaderno</h2>
+      <p class="source-note">Elige un grupo y copia sus enlaces. En «Añadir fuentes» → «Sitio web», pega la lista completa. NotebookLM importa también los PDF. Si falta uno, descárgalo aquí y súbelo como archivo. Evita añadir dos veces el mismo documento.</p>
+    </div>
+    <div class="resource-zone nb-grid">
+      ${l.kits.map((group,i) => {
+        const pdf = group.sources.filter(c => l.sources[c].kind === 'PDF');
+        const web = group.sources.filter(c => l.sources[c].kind === 'WEB');
+        const copied = group.sources.every(c => copiedUrls.has(l.sources[c].url));
+        return `<section class="panel nb-kit">
+          <div class="nb-label">Cuaderno 0${i+1} · ${pdf.length} PDF · ${web.length} ${web.length===1 ? 'web' : 'webs'}</div>
+          <h2>${e(group.name)}</h2>
+          <p class="source-note">Para el primer prompt selecciona solo ${e(group.first)}.</p>
+          <button type="button" class="btn small" data-copy-kit="${i}">${icon(copied?'check':'copy')}<span>Copiar los ${group.sources.length} enlaces</span></button>
+          <h3>Documentos PDF</h3>
+          <ul class="resource-list">${pdf.map(sourceRow).join('')}</ul>
+          <h3>Páginas web</h3>
+          <ul class="resource-list">${web.map(sourceRow).join('')}</ul>
+          <p class="source-note nb-note">${e(group.note)}</p>
+        </section>`;
+      }).join('')}
+    </div>
+    <p class="source-note">S1 está en los dos cuadernos. Son ocho fuentes distintas en total. Los PDF se ofrecen íntegros para la práctica. Las fechas indican la actualización en EMA o CIMA, o la publicación del informe de la AEMPS. Comprueba el original antes de utilizarlo en tu trabajo.</p>`;
+  }
+
+  const resourceAction = {
+    research: 'Archivos', notebook: 'Ver las fuentes', agent: 'Ofertas y solución',
+    coding: 'Ver el ejemplo', imagen: 'Ver los cuatro mapas'
+  };
+
+  function journeyGuide(row) {
+    return `<details class="practice-review journey-guide">
+      <summary>Completar el mapa de ${e(row.persona.split(',')[0])}</summary>
+      <p>Ejemplo de aula. Añade estos textos debajo de las imágenes una vez revisadas.</p>
+      <ol>${row.stages.map(([stage,question,barrier,idea]) => `<li>
+        <strong>${e(stage)}</strong> · ${e(question)}
+        <span>${e(barrier)} <b>Posible apoyo</b> · ${e(idea)}</span>
+      </li>`).join('')}</ol>
+      <p><b>Pregunta para validar la hipótesis</b><br>${e(row.validate)}</p>
+    </details>`;
+  }
+
   function renderLessonTabContent(l, t) {
     const primaryTool = l.tools?.[0];
-    const previewFiles = l.files.filter(([label, , kind]) => isPreviewable(kind)&&!label.startsWith('Todos los')&&!label.startsWith('Hoja de trabajo'));
+    const firstCode = l.prompts[0][3];
+    const start = l.kits ? href(l, 'recursos') : href(l, 'prompt') + (l.journeys ? '' : '/' + firstCode);
+    const jumpLabels = l.kits
+      ? ['Diferencias', 'Propuesta de valor', 'Pódcast', 'Infografía', 'Vídeo corto', 'Vídeo largo', 'Informe', 'Mapa mental']
+      : l.journeys ? ['Senshio', 'Anaomi', 'Ceciliana', 'Fetcroja', 'Editar una escena'] : null;
 
     if (t === 'prompt') {
       return `<div class="prompts-intro">
         <div>
-          <h2>Prompts listos para copiar</h2>
-          <p class="source-note">${l.id==='notebook'?'En NotebookLM añade las fuentes por separado y copia solo la instrucción. En Copilot usa el bloque con materiales.':'Usa «Copiar con materiales» para incluir los archivos de texto. Adjunta por separado cualquier imagen que necesites.'}</p>
+          <h2>${l.event ? 'Un encargo para tu dot' : 'Prompts listos para copiar'}</h2>
+          <p class="source-note">${e(l.promptIntro)}</p>
         </div>
         ${primaryTool ? `<a class="btn soft small" href="${e(primaryTool[1])}" target="_blank" rel="noopener noreferrer">${icon('external')}<span>Abrir ${e(primaryTool[0])}</span></a>` : ''}
       </div>
 
-      ${previewFiles.length ? `<div class="sim-chips-bar">
-        <span class="sim-chips-label">Archivos de la dinámica</span>
-        ${previewFiles.slice(0, 5).map(([label, url, kind]) =>
-          `<button type="button" class="sim-chip" data-preview-url="${e(url)}" data-preview-title="${e(label)}" data-preview-kind="${e(kind)}">${icon('eye')}<span>${e(label.split(' · ')[0])}</span></button>`
-        ).join('')}
-      </div>` : ''}
+      ${jumpLabels ? `<nav class="nb-jump" aria-label="Ir a un prompt">
+        ${jumpLabels.map((name,i) => `<a href="${href(l,'prompt')}/${l.prompts[i][3]}">${l.prompts[i][3]} · ${e(name)}</a>`).join('')}
+      </nav>` : ''}
 
       <div class="prompt-list">
-        ${l.prompts.map(([label, p, merged, code, hint, path], idx) => {
+        ${l.prompts.map(([label, p, , code, hint, path], idx) => {
           const clean = p.trim();
           const words = clean.split(/\s+/).length;
-          return `<section class="prompt-item" id="prompt-${e(code)}" tabindex="-1">
+          const block = !l.kits ? '' : idx === 0 ? '<h2 class="nb-section">Chat · Dos prompts</h2>' : idx === 2 ? '<h2 class="nb-section">Studio · Seis formatos</h2>' : '';
+          return `${block}<section class="prompt-item" id="prompt-${e(code)}" tabindex="-1">
             <div class="prompt-head">
               <div class="prompt-title-wrap">
                 <h3>${e(label)}</h3>
                 <span class="prompt-stats">${words} palabras</span>
               </div>
               <div class="prompt-actions">
-                ${merged ? `<button type="button" class="btn soft small" data-copy-prompt-with-case="${idx}">${icon('copy')}<span>Copiar con materiales</span></button>` : ''}
-                <button type="button" class="btn small" data-copy-prompt="${idx}">${icon('copy')}<span>${merged?'Copiar solo prompt':'Copiar prompt'}</span></button>
+                <button type="button" class="btn small" data-copy-prompt="${idx}">${icon('copy')}<span>Copiar prompt</span></button>
               </div>
             </div>
             <p class="prompt-hint">${e(hint)}</p>
             <pre class="prompt-body">${e(clean)}</pre>
+            ${l.journeyInfo?.[idx] ? journeyGuide(l.journeyInfo[idx]) : ''}
             <div class="prompt-foot">
-              <a class="text-link" href="${e(path)}" download>${icon('download')} Descargar ${e(code)}${merged?' con materiales':''} en TXT</a>
+              <a class="text-link" href="${e(path)}${revision}" download>${icon('download')} Descargar ${e(code)} en TXT</a>
               <a class="text-link" href="${href(l,'prompt')}/${e(code)}">Enlace al prompt ${icon('arrow')}</a>
             </div>
           </section>`;
@@ -684,64 +745,24 @@
     }
 
     if (t === 'recursos') {
-      const copiedCount = l.copyrefs ? l.refs.filter(([, u]) => copiedUrls.has(u)).length : 0;
+      if (l.kits) return notebookSources(l);
       return `<div class="resource-zone">
         <section class="panel">
-          <div class="panel-head">
-            <h2>Archivos de la práctica</h2>
-            <span class="prompt-stats">${l.files.length} archivos</span>
-          </div>
-          <p class="source-note">Los archivos de texto y datos se pueden previsualizar y copiar sin salir de esta página.</p>
-          ${renderResourceList(l.files)}
-        </section>
-
-        <section class="panel">
-          <div class="panel-head">
-            <h2>Herramientas</h2>
-          </div>
+          <div class="panel-head"><h2>Herramientas</h2></div>
+          <p class="source-note">${e(l.toolsNote)}</p>
           ${renderResourceList(l.tools)}
-
-          <h3>Referencias y documentos públicos</h3>
-          ${l.copyrefs ? `<p class="source-note">Pega W1 y W2 como fuentes independientes en NotebookLM. W3 y W4 sirven de contraste. Si la importación falla, usa 02_Paginas.txt y comprueba el original.</p>
-          <div class="copy-all-row">
-            <span>${copiedCount} de ${l.refs.length} URLs copiadas en esta sesión</span>
-            <button type="button" class="btn small" data-copy-all-refs>${icon('copy')}<span>Copiar todas las URLs</span></button>
-          </div>` : ''}
-          ${renderResourceList(l.refs, { copy: Boolean(l.copyrefs) })}
+          ${l.event ? `<a class="text-link first-action" href="${start}">${icon('copy')} Abrir el prompt 3A</a>` : ''}
+        </section>
+        <section class="panel">
+          <div class="panel-head"><h2>${e(l.filesTitle)}</h2></div>
+          ${l.event ? `<p class="source-note">Precios ficticios con IVA. Las tres propuestas cubren el horario, el aforo, la accesibilidad y el wifi.</p>
+            ${l.offers.map(([id,text])=>`<p class="offer-line"><strong>${e(id)}</strong><span>${e(text)}</span></p>`).join('')}
+            <details class="practice-review"><summary>Ver la solución al terminar</summary>
+              ${l.solution.map(([title,text])=>`<p><b>${e(title)}</b><br>${e(text)}</p>`).join('')}
+            </details>` : `<p class="source-note">${e(l.filesNote)}</p>
+            ${renderResourceList(l.files)}`}
         </section>
       </div>`;
-    }
-
-    if (t === 'laboratorio' && l.lab) {
-      const [title, desc, label, url] = l.lab;
-      const isHtmlLab = url.endsWith('.html');
-      const isMdLab = url.endsWith('.md');
-
-      return `<section class="lab-card">
-        <div class="lab-card-head">
-          <div>
-            <h2>${e(title)}</h2>
-            <p>${e(desc)}</p>
-          </div>
-        </div>
-        <div class="lab-actions">
-          ${isHtmlLab
-            ? `${btn(label + ' en pestaña nueva', url, '', 'target="_blank" rel="noopener noreferrer"', 'external')}
-               ${btn('Descargar HTML local', url, 'outline', 'download', 'download')}`
-            : isMdLab
-              ? `<button type="button" class="btn" data-preview-url="${e(url)}" data-preview-title="${e(title)}" data-preview-kind="MD">${icon('eye')}<span>Leer guía aquí</span></button>
-                 ${btn('Descargar guía (MD)', url, 'outline', 'download', 'download')}`
-              : btn(label, url, '', 'target="_blank" rel="noopener noreferrer"', 'flask')
-          }
-        </div>
-        ${isHtmlLab ? `<div class="lab-frame-wrap">
-          <div class="lab-frame-bar">
-            <span>Vista interactiva integrada · ${e(url.split('/').pop())}</span>
-            <a class="text-link" href="${e(url)}" target="_blank" rel="noopener noreferrer">Pantalla completa ${icon('external')}</a>
-          </div>
-          <iframe class="lab-iframe" src="${e(url)}" title="${e(title)}" loading="lazy"></iframe>
-        </div>` : ''}
-      </section>`;
     }
 
     // Default tab: 'guia'
@@ -750,7 +771,10 @@
     const pct = Math.round((checked.size / total) * 100);
 
     return `<section class="case-brief">
-      <div class="brief-start"><h2>Encargo de práctica</h2><p>${e(l.brief)}</p>${l.id==='research'?`<a class="text-link first-action" href="${trialURL}" target="_blank" rel="noopener">${icon('clock')} Antes de usar IA, haz la prueba X/Y</a>`:''}</div>
+      <div class="brief-start">
+        <h2>Encargo de práctica</h2><p>${e(l.brief)}</p>
+        <a class="text-link first-action" href="${start}">${icon(l.kits ? 'file' : 'copy')} ${e(l.startLabel)}</a>
+      </div>
       <details class="tool-details" open><summary>Qué vas a aprender</summary><p>${e(l.goal)}</p><p>${e(l.toolInfo)}</p></details>
     </section>
     <div class="content-pair">
@@ -787,10 +811,9 @@
         <div class="quick-box">
           <h3>Accesos rápidos</h3>
           <div class="quick-actions-col">
-            ${primaryTool ? `<a class="btn outline small" href="${e(primaryTool[1])}" target="_blank" rel="noopener noreferrer"><span>Abrir ${e(primaryTool[0])}</span>${icon('external')}</a>` : ''}
-            <a class="btn small" href="${href(l, 'prompt')}"><span>Ver los prompts</span>${icon('arrow')}</a>
-            <a class="btn soft small" href="${href(l, 'recursos')}"><span>Ver los archivos</span>${icon('file')}</a>
-            ${l.lab ? `<a class="btn outline small" href="${href(l, 'laboratorio')}"><span>Abrir laboratorio</span>${icon('flask')}</a>` : ''}
+            ${l.shortcuts.map(([name, url], i) => `<a class="btn${i ? ' outline' : ''} small" href="${e(url)}" target="_blank" rel="noopener noreferrer"><span>${e(name)}</span>${icon('external')}</a>`).join('')}
+            ${l.id === 'research' ? '' : `<a class="btn outline small" href="${href(l, 'prompt')}"><span>${l.event ? 'Ver el prompt' : 'Ver los prompts'}</span>${icon('arrow')}</a>`}
+            <a class="btn soft small" href="${href(l, 'recursos')}"><span>${e(resourceAction[l.id])}</span>${icon('file')}</a>
           </div>
         </div>
       </aside>
@@ -800,14 +823,14 @@
   function showLesson(l, t) {
     syncTimerForLesson(l);
     const i = lessons.indexOf(l);
-    const tabs = l.lab ? tabNames : tabNames.slice(0, 3);
+    const tabs = tabNames;
     const isDone = done.has(l.id);
     const primaryTool = l.tools?.[0];
     const duration = getDurationLabel(i);
 
     const tabCountFor = id => {
-      if (id === 'prompt') return l.prompts.length;
-      if (id === 'recursos') return l.files.length + l.refs.length;
+      if (id === 'prompt') return l.event ? null : l.prompts.length;
+      if (id === 'recursos') return l.kits ? Object.keys(l.sources).length : null;
       return null;
     };
 
@@ -843,7 +866,7 @@
                 ${primaryTool ? `<a class="btn small" href="${e(primaryTool[1])}" target="_blank" rel="noopener noreferrer">${icon('external')}<span>Abrir ${e(primaryTool[0])}</span></a>` : ''}
                 ${t === 'prompt'
                   ? `<a class="btn outline small" href="${href(l, 'recursos')}" data-header-secondary>${icon('file')}<span>Ver recursos</span></a>`
-                  : `<a class="btn outline small" href="${href(l, 'prompt')}" data-header-secondary>${icon('copy')}<span>Ver prompts</span></a>`}
+                  : `<a class="btn outline small" href="${href(l, 'prompt')}" data-header-secondary>${icon('copy')}<span>${l.event ? 'Ver prompt' : 'Ver prompts'}</span></a>`}
               </div>
             </div>
             <figure class="lesson-thumb">
@@ -856,7 +879,7 @@
             ${tabs.map(([id, label]) => {
               const cnt = tabCountFor(id);
               return `<a href="${href(l, id)}" data-tab-id="${e(id)}" ${id === t ? 'aria-current="page"' : ''}>
-                <span>${e(label)}</span>
+                <span>${l.event && id === 'prompt' ? 'Prompt' : e(label)}</span>
                 ${cnt !== null ? `<span class="tab-count">${cnt}</span>` : ''}
               </a>`;
             }).join('')}
@@ -922,11 +945,20 @@
 
   function render() {
     const hash = location.hash.replace(/^#/, '');
-    const [sect, id, sub, pcode] = hash.split('/');
+    const [sect, id, sub, requestedCode] = hash.split('/');
+    const pcode = id === 'notebook' && requestedCode === '2A2' ? '2A'
+      : id === 'agent' && ['3B', '3C'].includes(requestedCode) ? '3A' : requestedCode;
     if(sect==='contenido-principal'&&app.children.length)return;
 
     const lesson = sect === 'dinamica' ? lessons.find(l => l.id === id) : null;
-    const tab = lesson && tabNames.some(([k]) => k === sub) && (sub !== 'laboratorio' || lesson.lab) ? sub : 'guia';
+    const tab = lesson && tabNames.some(([k]) => k === sub) ? sub : 'guia';
+    if (lesson && sub && tab !== sub) {
+      history.replaceState(null, '', href(lesson));
+    } else if (lesson && tab === 'prompt' && requestedCode &&
+               (pcode !== requestedCode || !lesson.prompts.some(p => p[3] === pcode))) {
+      const validCode = lesson.prompts.some(p => p[3] === pcode);
+      history.replaceState(null, '', href(lesson, 'prompt') + (validCode ? '/' + pcode : ''));
+    }
     const view = lesson ? 'inicio' : (['agenda', 'materiales'].includes(sect) ? sect : 'inicio');
     const routeKey = lesson ? `lesson:${lesson.id}` : view;
 
@@ -954,7 +986,7 @@
           sec.innerHTML = `${icon('file')}<span>Ver recursos</span>`;
         } else {
           sec.href = href(lesson, 'prompt');
-          sec.innerHTML = `${icon('copy')}<span>Ver prompts</span>`;
+          sec.innerHTML = `${icon('copy')}<span>${lesson.event ? 'Ver prompt' : 'Ver prompts'}</span>`;
         }
       }
     } else {
@@ -1175,7 +1207,7 @@
     activeSearchIdx = 0;
 
     if (!matches.length) {
-      searchResults.innerHTML = `<div class="empty-state"><strong>Sin resultados para «${e(query)}»</strong><p>Prueba con Te Toca, Copilot, 3A, CSV o Deep Research.</p></div>`;
+      searchResults.innerHTML = `<div class="empty-state"><strong>Sin resultados para «${e(query)}»</strong><p>Prueba con Te Toca, Senshio, 3A, evento o paciente.</p></div>`;
       return;
     }
 
@@ -1334,40 +1366,15 @@
       return;
     }
 
-    // Copia el bloque completo solo si incluye las fuentes del ejercicio.
-    if (b.dataset.copyPromptWithCase !== undefined && route.lesson) {
-      const both=route.lesson.prompts[Number(b.dataset.copyPromptWithCase)]?.[2];
-      if(both && await copyText(both.trim())) {
-        flashCopiedButton(b,'Todo copiado');
-        toast('Prompt y materiales copiados al portapapeles');
-      }
-      return;
-    }
-
-    // 6. Copy individual NotebookLM URL (tracks session state!)
-    if (b.dataset.copyUrl) {
-      const url = b.dataset.copyUrl;
-      if (await copyText(url)) {
-        copiedUrls.add(url);
-        toast('URL copiada para pegar en NotebookLM');
-        if (route.lesson && route.tab === 'recursos') {
-          const tabHost = app.querySelector('#lesson-tab-content');
-          if (tabHost) tabHost.innerHTML = renderLessonTabContent(route.lesson, 'recursos');
-        }
-      }
-      return;
-    }
-
-    // 7. Copy all NotebookLM URLs at once
-    if (b.hasAttribute('data-copy-all-refs') && route.lesson) {
-      const all = route.lesson.refs.map(([, u]) => u).join('\n');
-      if (await copyText(all)) {
-        route.lesson.refs.forEach(([, u]) => copiedUrls.add(u));
-        flashCopiedButton(b, 'URLs copiadas');
-        toast(`${route.lesson.refs.length} URLs copiadas`);
-        const tabHost = app.querySelector('#lesson-tab-content');
-        if (tabHost) tabHost.innerHTML = renderLessonTabContent(route.lesson, 'recursos');
-      }
+    // Copy one source or the entire group for this notebook.
+    if (b.dataset.copyUrl || b.hasAttribute('data-copy-kit')) {
+      const l = route.lesson;
+      const group = l?.kits?.[Number(b.dataset.copyKit)];
+      const urls = group ? group.sources.map(c => l.sources[c].url) : [b.dataset.copyUrl];
+      if (!urls[0] || !(await copyText(urls.join('\n')))) return;
+      urls.forEach(url => copiedUrls.add(url));
+      flashCopiedButton(b, group ? 'Enlaces copiados' : 'Copiada');
+      toast(group ? `${urls.length} enlaces copiados · ${group.name}` : 'URL copiada para pegar en NotebookLM');
       return;
     }
 

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+  <title>Senshio · Sesión interna de producto | Simulación de aula</title>
+  <style>
+    :root{--red:#D80C24;--dark:#2D313F;--muted:#585E6A;--rule:#e5e5e9;--tint:#fff4f5;--deep:#a00a1f;color:var(--dark);background:white;font:16px/1.49 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+    *{box-sizing:border-box}
+    body,h1,h2,p,ul,li,dl,dd,ol,figure{padding:0;margin:0}
+    html{scroll-padding-top:20px}
+    .wrap{width:min(90%,1120px);margin:auto}
+    .top,.foot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+    .top{padding:23px 0;border-bottom:1px solid var(--rule)}
+    .word{font-weight:770;letter-spacing:-.3px}.word span{color:var(--red)}
+    .demo{color:var(--deep);font-size:.87rem;font-weight:650;background:var(--tint);padding:6px 12px;border-radius:8px}
+    .hero{position:relative;display:grid;grid-template-columns:1.26fr .74fr;gap:7%;align-items:center;padding:clamp(36px,5vw,68px) 0}
+    .time{font-weight:700;color:var(--red);font-size:clamp(.97rem,1.3vw,1.14rem);margin-bottom:18px}
+    h1{font-size:clamp(2rem,4.2vw,3.8rem);font-weight:730;letter-spacing:-.046em;line-height:1.01;text-wrap:balance}
+    .brand{display:block;color:var(--dark);font-size:1.55em;font-weight:800;line-height:1.02;letter-spacing:-.062em;margin-bottom:8px}
+    .lead{font-size:clamp(1rem,1.42vw,1.16rem);max-width:57ch;margin:21px 0 25px;color:#444956}
+    .cta{display:inline-flex;align-items:center;justify-content:center;gap:18px;font:inherit;font-weight:700;padding:13px 20px;min-height:48px;color:white;background:var(--red);border-radius:8px;text-decoration:none;border:1px solid var(--red);cursor:pointer}
+    .cta:hover{background:var(--deep);border-color:var(--deep)}
+    .cta span{font-size:1.4em;line-height:1}
+    .cta.alt{background:white;color:var(--deep);border-color:#e8c1c6}
+    .cta.alt:hover{background:var(--tint)}
+    :is(a,button,input,select):focus-visible,[tabindex="-1"]:focus-visible{outline:3px solid #293650;outline-offset:4px}
+    .poster{position:relative;width:100%;aspect-ratio:1.18;background:var(--red);border-radius:16px;isolation:isolate;overflow:hidden;padding:7%;display:flex;flex-direction:column;justify-content:space-between;letter-spacing:-.02em;color:white}
+    .poster svg{position:absolute;width:135%;height:135%;top:6%;left:10%;z-index:-1}
+    .poster .big{font-size:clamp(6.6rem,10vw,8.2rem);line-height:.83;font-weight:790;letter-spacing:-.085em}
+    .poster .date{font-size:1.32rem;font-weight:680;line-height:1.13}
+    .facts{display:grid;grid-template-columns:1.28fr 1fr 1fr;gap:35px;padding:24px 0;border-block:1px solid var(--rule)}
+    .facts dt,.kicker{color:var(--red);font-size:.83rem;font-weight:750;margin-bottom:4px}
+    .facts dd{font-weight:690;font-size:1.1rem;letter-spacing:-.015em}
+    .facts dd small{display:block;color:var(--muted);font-size:.9rem;font-weight:450;margin-top:3px;}
+    .content{display:grid;grid-template-columns:minmax(0,1.13fr) minmax(0,.87fr);gap:8%;align-items:start;padding:48px 0 58px}
+    h2{font-size:clamp(1.7rem,2.4vw,2.1rem);letter-spacing:-.04em;font-weight:740;line-height:1.14;margin-bottom:15px}
+    ol{list-style:none}li{display:grid;grid-template-columns:78px auto;padding:13px 0;border-bottom:1px solid var(--rule);font-weight:520}
+    time{color:var(--deep);font-weight:730;font-variant-numeric:tabular-nums}
+    #inscripcion{background:#f7f7f9;border-radius:16px;padding:clamp(20px,2.7vw,34px);scroll-margin-top:12px}
+    .hint,.foot,.notice{font-size:.925rem;color:var(--muted)}
+    label{display:block;font-weight:680;font-size:.95rem;margin-bottom:6px}
+    input,select{width:100%;max-width:100%;font:inherit;color:var(--dark);background:white;border:1px solid #aeb0b6;border-radius:7px;min-height:48px;padding:10px 11px}
+    .field{margin:19px 0}
+    .error{color:var(--deep);font-size:.9rem;font-weight:610;margin-top:6px}
+    .error:empty{margin:0}
+    [aria-invalid=true]{border:2px solid var(--red)}
+    form .cta{width:100%}.notice{margin-top:15px}
+    .foot{border-top:1px solid var(--rule);padding:22px 0 36px;font-size:.85rem}
+    .foot a{color:var(--deep)}
+    .success{border-left:3px solid var(--red);padding-left:15px;font-weight:660;margin-bottom:16px}
+    #datos{margin-top:12px;line-height:1.7}
+    .changes{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+    [hidden]{display:none!important}
+    @media(max-width:850px){.hero{grid-template-columns:1.4fr .6fr;gap:5%}.poster{aspect-ratio:.86}.content{gap:4%}.facts{gap:18px}}
+    @media(max-width:690px){.wrap{width:89%}.hero,.content{grid-template-columns:1fr;gap:34px}.poster{display:none}.top{padding:15px 0;gap:9px}.demo{padding:4px 8px;font-size:.81rem}.facts{grid-template-columns:1fr;gap:14px;padding:20px 0}.facts dd{font-size:1.01rem}.facts dt{margin:0}.facts dd small{margin:0}.content{padding:32px 0}.hero .cta{width:100%}li{grid-template-columns:65px minmax(0,1fr)}.foot{padding-bottom:26px}.lead{margin:16px 0 20px}.time{max-width:29ch}.cta{font-size:.95rem}.changes .cta{width:100%}}
+    @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+    @media print{.cta,.foot a{display:none}.poster{print-color-adjust:exact;-webkit-print-color-adjust:exact}.hero{padding:26px 0}.content{padding:30px 0}.wrap{width:97%}li{padding-block:7px}}
+  </style>
+</head>
+<body id="inicio">
+  <header class="wrap top">
+    <div class="word">Shionogi España &nbsp;<span>/</span>&nbsp; Marketing</div>
+    <p class="demo">Simulación de aula · Evento ficticio</p>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="nombre">
+      <div>
+        <p class="time">Jueves 18 de febrero de 2027 · Madrid</p>
+        <h1 id="nombre"><span class="brand">Senshio</span>Sesión interna de producto</h1>
+        <p class="lead">Marketing, Medical y Ventas revisarán juntos cómo respaldar un mensaje con fuentes y qué preguntas conviene trasladar al equipo médico.</p>
+        <a class="cta" href="#inscripcion">Simular inscripción <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="poster" aria-hidden="true">
+        <svg viewBox="0 0 360 360" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#fff" stroke-width="1.25">
+          <g transform="translate(220 184) rotate(-32)">
+            <ellipse rx="146" ry="81"/><ellipse rx="140" ry="80" transform="rotate(7)"/><ellipse rx="134" ry="79" transform="rotate(14)"/><ellipse rx="128" ry="78" transform="rotate(21)"/><ellipse rx="122" ry="77" transform="rotate(28)"/><ellipse rx="116" ry="76" transform="rotate(35)"/><ellipse rx="110" ry="75" transform="rotate(42)"/><ellipse rx="104" ry="74" transform="rotate(49)"/><ellipse rx="98" ry="73" transform="rotate(56)"/><ellipse rx="92" ry="72" transform="rotate(63)"/><ellipse rx="86" ry="71" transform="rotate(70)"/><ellipse rx="80" ry="70" transform="rotate(77)"/>
+          </g>
+        </svg>
+        <strong class="big">18</strong><span class="date">Febrero<br>2027</span>
+      </figure>
+    </section>
+    <dl class="facts">
+      <div><dt>Encuentro presencial</dt><dd>Atocha, Madrid<small>Hotel pendiente de confirmación</small></dd></div>
+      <div><dt>Horario</dt><dd>09:00 – 14:30<small>Hora de Madrid</small></dd></div>
+      <div><dt>Aforo previsto</dt><dd>28 personas<small>Solo equipos internos</small></dd></div>
+    </dl>
+    <section class="content" aria-label="Programa e inscripción">
+      <div>
+        <p class="kicker">18 de febrero</p>
+        <h2>Programa de la sesión</h2>
+        <ol>
+          <li><time datetime="09:00">09:00</time><span>Bienvenida y objetivos</span></li>
+          <li><time datetime="09:15">09:15</time><span>Lectura de la ficha técnica</span></li>
+          <li><time datetime="10:30">10:30</time><span>Pausa café</span></li>
+          <li><time datetime="11:00">11:00</time><span>Taller de mensajes por equipos</span></li>
+          <li><time datetime="12:30">12:30</time><span>Revisión con Medical</span></li>
+          <li><time datetime="13:15">13:15</time><span>Conclusiones y próximos pasos</span></li>
+          <li><time datetime="13:30">13:30</time><span>Almuerzo de trabajo</span></li>
+          <li><time datetime="14:30">14:30</time><span>Cierre</span></li>
+        </ol>
+      </div>
+      <section id="inscripcion" tabindex="-1" aria-labelledby="titform">
+        <p class="kicker">Formulario de prueba</p>
+        <h2 id="titform">Simula tu inscripción</h2>
+        <form id="formulario" autocomplete="off" novalidate>
+          <p class="hint" id="ayuda">Usa un alias de Equipo 01 a Equipo 99. No introduzcas datos personales.</p>
+          <div class="field">
+            <label for="alias">Alias de prueba</label>
+            <input id="alias" type="text" required maxlength="20" placeholder="Equipo 07" autocapitalize="off" autocomplete="off" spellcheck="false" aria-describedby="ayuda fallo-alias">
+            <p class="error" id="fallo-alias" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="area">Área</label>
+            <select id="area" required aria-describedby="fallo-area" autocomplete="off">
+              <option value="">Elige un área</option>
+              <option>Marketing</option>
+              <option>Medical</option>
+              <option>Ventas</option>
+            </select>
+            <p class="error" id="fallo-area" aria-live="polite"></p>
+          </div>
+          <button class="cta" type="submit">Simular inscripción <span aria-hidden="true">→</span></button>
+        </form>
+        <div id="confirmacion" hidden tabindex="-1">
+          <h2>Resumen de la prueba</h2>
+          <p class="success" role="status">Inscripción simulada. No se ha reservado ninguna plaza.</p>
+          <p id="datos"></p>
+          <p>18 de febrero de 2027<br>09:00 – 14:30 · Atocha, Madrid</p>
+          <div class="changes">
+            <button type="button" class="cta" id="editar">Modificar</button>
+            <button type="button" class="cta alt" id="reiniciar">Empezar de nuevo</button>
+          </div>
+        </div>
+        <p class="notice">No se envían ni guardan datos.</p>
+        <noscript>Activa JavaScript para probar la inscripción.</noscript>
+      </section>
+    </section>
+  </main>
+  <footer class="wrap foot"><span>Ejercicio de IA para Marketing · Uso interno · Sin validez promocional</span><a href="#inicio">Volver arriba ↑</a></footer>
+  <script>
+    'use strict';
+    const byId = id => document.getElementById(id);
+    const form = byId('formulario');
+    const alias = byId('alias');
+    const area = byId('area');
+    const confirmation = byId('confirmacion');
+    const check = el => {
+      const field = el === alias;
+      const valid = field ? /^Equipo (?:0[1-9]|[1-9]\d)$/.test(el.value.trim()) :
+        ['Marketing','Medical','Ventas'].includes(el.value);
+      const message = field ? 'Escribe un alias válido, por ejemplo «Equipo 07».' : 'Elige Marketing, Medical o Ventas.';
+      byId('fallo-' + el.id).textContent = valid ? '' : message;
+      if (valid) el.removeAttribute('aria-invalid');
+      else el.setAttribute('aria-invalid', 'true');
+      return valid;
+    };
+    const restore = clear => {
+      if (clear) form.reset();
+      byId('datos').textContent = '';
+      confirmation.hidden = true;
+      byId('titform').hidden = false;
+      form.hidden = false;
+      alias.focus();
+    };
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const failed = [alias, area].filter(el => !check(el));
+      if (failed.length) { failed[0].focus(); return; }
+      byId('datos').textContent = alias.value.trim() + ' · ' + area.value;
+      form.hidden = true;
+      byId('titform').hidden = true;
+      confirmation.hidden = false;
+      confirmation.focus();
+    });
+    [alias, area].forEach(el => el.addEventListener('input', () => {
+      if (el.hasAttribute('aria-invalid')) check(el);
+    }));
+    byId('editar').addEventListener('click', () => restore(false));
+    byId('reiniciar').addEventListener('click', () => restore(true));
+    window.addEventListener('pageshow', () => form.reset());
+  </script>
+</body>
+</html>

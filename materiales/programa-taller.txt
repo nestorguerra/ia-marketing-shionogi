@@ -2,12 +2,12 @@ IA aplicada al marketing · Shionogi · 14 de diciembre de 2026
 Horario peninsular español
 
 10:00–10:45   Apertura, prueba inicial sin IA y primer brief en Copilot   ·   45 min
-10:45–11:20   Deep Research   ·   35 min
+10:45–11:20   Gemini Deep Research   ·   35 min
 11:20–11:55   NotebookLM   ·   35 min
 11:55–12:10   Pausa y cambio de roles en la pareja   ·   15 min
-12:10–12:50   Agentes Copilot   ·   40 min
-12:50–13:05   Vibe coding   ·   15 min
-13:05–13:30   Generación de imágenes   ·   25 min
+12:10–12:50   Agentes · Dots de ChatGPT   ·   40 min
+12:50–13:05   Vibe coding · Página del evento   ·   15 min
+13:05–13:30   Generación de imágenes · Recorridos del paciente   ·   25 min
 13:30–14:00   Prueba con IA, revisión cruzada y propuesta de piloto   ·   30 min
 
 https://nestorguerra.github.io/ia-marketing-shionogi/

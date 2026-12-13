@@ -16,4 +16,4 @@ Actúa como editor de un brief de Marketing para España. Trabaja únicamente co
 
 Ejemplo de entrada simulada
 
-El lunes, Marketing quiere saber si cambia su calendario al conocer una noticia sobre la reserva estratégica española. Solo disponemos de fichas de fuentes públicas. Dirección necesita una alerta de hasta 90 palabras con una pregunta para Acceso. Evita atribuir una compra sin identificar el expediente y un acto concreto.
+Marketing quiere atraer visitas a la guía de «Te Toca» desde redes. La agencia puede preparar un vídeo corto o un carrusel. Queremos comparar tres campañas en España antes de elegir qué formato probar. Necesitamos una recomendación con enlaces y una forma de medirla.

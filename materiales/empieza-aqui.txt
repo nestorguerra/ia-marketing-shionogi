@@ -1,15 +1,17 @@
 IA aplicada al marketing · Shionogi España · 14 de diciembre de 2026
 Néstor Guerra · NCompany
 
-Descomprime el paquete completo y abre index.html en un navegador de escritorio. Los laboratorios y los ejemplos funcionan en local. La guía está en descargas. Los documentos y los prompts de cada caso se encuentran en su carpeta de materiales.
+Descomprime el paquete completo y abre index.html en un navegador de escritorio. Puedes consultar los ejemplos sin conexión. La guía está en descargas. Los documentos y los prompts de cada caso se encuentran en su carpeta de materiales.
 
 1. Abre comparar.html para la prueba X/Y. La primera pasada se hace sin IA.
-2. En la web, elige una dinámica. En Guía tienes la secuencia por minutos. En Prompts puedes copiar la instrucción o la instrucción con los archivos del ejercicio.
-3. En NotebookLM separa las fuentes. En Copilot usa un chat nuevo al retirar una fuente. Si el navegador bloquea algún archivo en local, abre la carpeta de la dinámica y los TXT directamente.
-4. Abre el HTML del laboratorio para practicar sin conexión a una IA. Descarga tu hoja antes de cambiar de pestaña del curso. No se envían respuestas. El progreso de las casillas queda en tu navegador si lo permite.
-5. Al final vuelve a comparar.html y resuelve con IA la otra tarea. Incluye el tiempo de revisión. La guía contiene las pautas para contrastar las respuestas.
+2. En la web, elige una dinámica. En Guía tienes la secuencia por minutos. En Gemini pega el prompt 1A en un chat normal y lleva la respuesta a Deep Research. No necesitas adjuntar archivos. Si falla la conexión, abre la ficha de «Te Toca» en 01-investigacion.
+3. En NotebookLM abre un cuaderno por competidor. Cada persona de la pareja prepara uno. Importa los enlaces de tu grupo o sube los PDF de 02-cuaderno. Para Intrarosa usa S1, I1 e I2. Para Vagifem usa S1, V1 y V2. Añade después las páginas web de tu grupo. Evita cargar el mismo PDF dos veces. Sin conexión, abre las dos fichas y compara sus apartados 4.1 y 4.2.
+4. En Agentes copia 3A. Las ofertas son simuladas y el correo se redacta en pantalla. No conectes el buzón. Si no tienes un dot activo, sigue la demostración y revisa los importes de Recursos.
+5. En Vibe coding usa 4A para crear la página del evento. En 04-prototipo encontrarás Landing-Senshio.html. La inscripción es una simulación local. Utiliza Equipo 07 para probarla.
+6. Para las imágenes elige un caso entre 5A y 5D. En 05-creatividad encontrarás Mapas-del-paciente.pdf con los cuatro recorridos ficticios. El prompt 5E sirve para corregir una sola escena.
+7. Al final vuelve a comparar.html y resuelve con IA la otra tarea. Incluye el tiempo de revisión. La guía contiene las pautas para contrastar las respuestas.
 
-Los datos de campaña, peticiones, entrevistas, perfiles y mensajes son ficticios. Los nombres de productos y las páginas públicas se usan para ejercitar la verificación documental a fecha de 13 de diciembre de 2026. Estos materiales no son una recomendación sanitaria ni una pieza aprobada. No uses datos internos ni datos personales. Revisa siempre los originales vigentes y los procedimientos aplicables.
+Trabaja únicamente con cuentas y datos autorizados. No subas información interna ni personal. Los eventos, personajes, preguntas y ofertas son simulaciones. Estos materiales de formación carecen de validez clínica o promocional. Consulta los originales vigentes antes de reutilizar un dato.
 
-Las fuentes públicas y las herramientas de terceros necesitan conexión y un entorno autorizado. La web y los laboratorios funcionan con los archivos del taller.
+La guía, los PDF y el ejemplo de inscripción se pueden abrir sin conexión. Las herramientas de IA y los enlaces externos requieren conexión.
 https://nestorguerra.github.io/ia-marketing-shionogi/
