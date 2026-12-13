@@ -33,7 +33,7 @@
     ['recursos', 'Recursos']
   ];
 
-  const revision = location.protocol === 'file:' ? '' : '?v=20261214.5';
+  const revision = location.protocol === 'file:' ? '' : '?v=20261214.6';
   const kit = (location.protocol==='file:'?'https://nestorguerra.github.io/ia-marketing-shionogi/':'')+'descargas/Taller-IA-Marketing-Shionogi.zip' + revision;
   const pb = 'descargas/Guia-IA-Marketing-Shionogi.pdf' + revision;
   const picAlt = {
@@ -314,7 +314,8 @@
         </div>
         <div class="resource-btns">
           ${preview ? `<button type="button" class="btn soft xs" data-preview-url="${e(url)}" data-preview-title="${e(label)}" data-preview-kind="${e(upperKind)}">${icon('eye')}<span>Ver y copiar</span></button>` : ''}
-          ${!ext ? `<a class="btn outline xs" href="${e(resourceURL)}" download aria-label="Descargar ${e(label)}" title="Descargar">${icon('download')}<span>${preview ? '' : 'Descargar'}</span></a>` : ''}
+          ${isHtmlOrPdf ? `<a class="btn soft xs" href="${e(resourceURL)}" target="_blank" rel="noopener noreferrer" aria-label="Abrir ${e(label)}">${icon('external')}<span>Abrir</span></a>` : ''}
+          ${!ext ? `<a class="btn outline xs" href="${e(resourceURL)}" download aria-label="Descargar ${e(label)}" title="Descargar ${e(label)}">${icon('download')}<span>${preview || isHtmlOrPdf ? '' : 'Descargar'}</span></a>` : ''}
           ${ext ? `<a class="btn outline xs" href="${e(url)}" target="_blank" rel="noopener noreferrer">${icon('external')}<span>Abrir</span></a>` : ''}
         </div>
       </li>`;
@@ -769,6 +770,7 @@
     const checked = getCheckedSteps(l.id);
     const total = l.steps.length;
     const pct = Math.round((checked.size / total) * 100);
+    const example = ['coding', 'imagen'].includes(l.id) ? l.files[0]?.[1] : null;
 
     return `<section class="case-brief">
       <div class="brief-start">
@@ -813,7 +815,7 @@
           <div class="quick-actions-col">
             ${l.shortcuts.map(([name, url], i) => `<a class="btn${i ? ' outline' : ''} small" href="${e(url)}" target="_blank" rel="noopener noreferrer"><span>${e(name)}</span>${icon('external')}</a>`).join('')}
             ${l.id === 'research' ? '' : `<a class="btn outline small" href="${href(l, 'prompt')}"><span>${l.event ? 'Ver el prompt' : 'Ver los prompts'}</span>${icon('arrow')}</a>`}
-            <a class="btn soft small" href="${href(l, 'recursos')}"><span>${e(resourceAction[l.id])}</span>${icon('file')}</a>
+            <a class="btn soft small" href="${example ? e(example) : href(l, 'recursos')}" ${example ? 'target="_blank" rel="noopener noreferrer"' : ''}><span>${e(resourceAction[l.id])}</span>${icon(example ? 'external' : 'file')}</a>
           </div>
         </div>
       </aside>
