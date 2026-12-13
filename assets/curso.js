@@ -33,7 +33,7 @@
     ['recursos', 'Recursos']
   ];
 
-  const revision = location.protocol === 'file:' ? '' : '?v=20261214.6';
+  const revision = location.protocol === 'file:' ? '' : '?v=20261214.7';
   const kit = (location.protocol==='file:'?'https://nestorguerra.github.io/ia-marketing-shionogi/':'')+'descargas/Taller-IA-Marketing-Shionogi.zip' + revision;
   const pb = 'descargas/Guia-IA-Marketing-Shionogi.pdf' + revision;
   const picAlt = {

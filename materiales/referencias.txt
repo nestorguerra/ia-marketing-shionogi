@@ -20,6 +20,9 @@ https://support.google.com/gemini/answer/16047321?hl=es-ES
 Microsoft 365 Copilot · Investigador
 https://support.microsoft.com/es-es/microsoft-365-copilot/get-started-with-researcher-in-microsoft-365-copilot
 
+Claude · Investigación profunda
+https://support.claude.com/es/articles/11088861-usar-investigacion-en-claude
+
 NOTEBOOKLM · Dos cuadernos independientes
 
 [S1] Senshio · Ficha técnica y prospecto
@@ -65,6 +68,18 @@ AGENTES · Todas las ofertas son de aula. Los hoteles enlazados no han presentad
 Dots de ChatGPT
 https://help.openai.com/es-es/articles/20001530-getting-started-with-your-dot
 https://help.openai.com/es-419/articles/20001066-skills-in-chatgpt
+
+Claude Duet
+https://claude.ai/duet
+
+Tasks de Gemini · Elige «Tarea» para empezar
+https://gemini.google.com/tasks
+
+Muse de Meta
+https://muse.ai/
+
+Grok Bot de X
+https://grok.com/product/bot
 
 Salones de Rafaelhoteles Atocha
 https://www.rafaelhoteles.com/eventos/nuestros-salones/
@@ -113,5 +128,5 @@ https://cima.aemps.es/cima/rest/medicamento?nregistro=1181291002
 
 Herramientas de imagen
 https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/
-https://openai.com/index/introducing-chatgpt-images-2-5/
+https://openai.com/index/introducing-images-2-6/
 https://support.microsoft.com/es-es/microsoft-365-copilot/create-ai-generated-images-with-the-microsoft-365-copilot-app
