@@ -5,11 +5,13 @@ Descomprime el paquete completo y abre index.html en un navegador de escritorio.
 
 1. Abre comparar.html para la prueba X/Y. La primera pasada se hace sin IA.
 2. En la web, elige una dinámica. En Guía tienes la secuencia por minutos. En Gemini pega el prompt 1A en un chat normal y lleva la respuesta a Deep Research. No necesitas adjuntar archivos. Si falla la conexión, abre la ficha de «Te Toca» en 01-investigacion.
-3. En NotebookLM abre un cuaderno por competidor. Cada persona de la pareja prepara uno. Importa los enlaces de tu grupo o sube los PDF de 02-cuaderno. Para Intrarosa usa S1, I1 e I2. Para Vagifem usa S1, V1 y V2. Añade después las páginas web de tu grupo. Evita cargar el mismo PDF dos veces. Sin conexión, abre las dos fichas y compara sus apartados 4.1 y 4.2.
+3. En Gemini Notebook abre un cuaderno por competidor. Cada persona de la pareja prepara uno. Importa los enlaces de tu grupo o sube los PDF de 02-cuaderno. Para Intrarosa usa S1, I1 e I2. Para Vagifem usa S1, V1 y V2. Añade después las páginas web de tu grupo. Evita cargar el mismo PDF dos veces. Sin conexión, abre las dos fichas y compara sus apartados 4.1 y 4.2.
 4. En Agentes copia 3A. Las ofertas son simuladas y el correo se redacta en pantalla. No conectes el buzón. Si no tienes un dot activo, sigue la demostración y revisa los importes de Recursos.
 5. En Vibe coding usa 4A para crear la página del evento. En 04-prototipo encontrarás Landing-Senshio.html. La inscripción es una simulación local. Utiliza Equipo 07 para probarla.
 6. Para las imágenes elige un caso entre 5A y 5D. En 05-creatividad encontrarás Mapas-del-paciente.pdf con los cuatro recorridos ficticios. El prompt 5E sirve para corregir una sola escena.
 7. Al final vuelve a comparar.html y resuelve con IA la otra tarea. Incluye el tiempo de revisión. La guía contiene las pautas para contrastar las respuestas.
+
+En Trucos tienes 60 ejemplos. Filtra por dinámica o herramienta para ver los pasos. La consulta funciona sin conexión. Los enlaces a las fuentes y las herramientas requieren internet.
 
 Trabaja únicamente con cuentas y datos autorizados. No subas información interna ni personal. Los eventos, personajes, preguntas y ofertas son simulaciones. Estos materiales de formación carecen de validez clínica o promocional. Consulta los originales vigentes antes de reutilizar un dato.
 

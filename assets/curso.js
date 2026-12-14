@@ -33,7 +33,7 @@
     ['recursos', 'Recursos']
   ];
 
-  const revision = location.protocol === 'file:' ? '' : '?v=20261214.7';
+  const revision = location.protocol === 'file:' ? '' : '?v=20261214.8';
   const kit = (location.protocol==='file:'?'https://nestorguerra.github.io/ia-marketing-shionogi/':'')+'descargas/Taller-IA-Marketing-Shionogi.zip' + revision;
   const pb = 'descargas/Guia-IA-Marketing-Shionogi.pdf' + revision;
   const picAlt = {
@@ -657,7 +657,7 @@
     </section>
     <div class="nb-intro">
       <h2>Fuentes por cuaderno</h2>
-      <p class="source-note">Elige un grupo y copia sus enlaces. En «Añadir fuentes» → «Sitio web», pega la lista completa. NotebookLM importa también los PDF. Si falta uno, descárgalo aquí y súbelo como archivo. Evita añadir dos veces el mismo documento.</p>
+      <p class="source-note">Elige un grupo y copia sus enlaces. En «Añadir fuentes» → «Sitio web», pega la lista completa. Gemini Notebook importa también los PDF. Si falta uno, descárgalo aquí y súbelo como archivo. Evita añadir dos veces el mismo documento.</p>
     </div>
     <div class="resource-zone nb-grid">
       ${l.kits.map((group,i) => {
@@ -899,6 +899,7 @@
             </button>
           </div>
 
+          <a class="t-go" href="#trucos/bloque/${e(l.id)}"><img src="assets/icono-${i+1}.webp" width="36" height="36" alt=""><span>10 trucos para esta dinámica</span>${icon('arrow')}</a>
           <nav class="pager" aria-label="Navegación entre dinámicas">
             ${i > 0 ? `<a class="pager-card" href="${href(lessons[i - 1])}">
               <span class="pager-dir">${icon('left')} Anterior</span>
@@ -942,6 +943,7 @@
   // =========================================================================
   // Router (with Partial Tab Updates to preserve Timer & Scroll!)
   // =========================================================================
+  const tips = window.crearTrucos({ app, lessons, e, norm, icon, copyText, flashCopiedButton, toast });
   let route = {};
   let prevRouteKey = null;
 
@@ -961,7 +963,7 @@
       const validCode = lesson.prompts.some(p => p[3] === pcode);
       history.replaceState(null, '', href(lesson, 'prompt') + (validCode ? '/' + pcode : ''));
     }
-    const view = lesson ? 'inicio' : (['agenda', 'materiales'].includes(sect) ? sect : 'inicio');
+    const view = lesson ? 'inicio' : (['agenda', 'materiales', 'trucos'].includes(sect) ? sect : 'inicio');
     const routeKey = lesson ? `lesson:${lesson.id}` : view;
 
     const sameLessonTabChange = lesson && prevRouteKey === routeKey && app.querySelector('#lesson-tab-content');
@@ -1002,7 +1004,8 @@
           ? program()
           : view === 'materiales'
             ? materials()
-            : home();
+            : view === 'trucos' ? tips.page() : home();
+      if (view === 'trucos') tips.mount(id, sub);
       if (prevRouteKey !== null && prevRouteKey !== routeKey) {
         window.scrollTo({ top: 0, behavior: 'instant' });
       }
@@ -1015,7 +1018,7 @@
       else a.removeAttribute('aria-current');
     }
 
-    document.title = `${lesson ? lesson.short : view === 'agenda' ? 'Programa' : view === 'materiales' ? 'Materiales' : 'Curso'} · IA aplicada al marketing · Shionogi`;
+    document.title = `${lesson ? lesson.short : view === 'agenda' ? 'Programa' : view === 'materiales' ? 'Materiales' : view === 'trucos' ? 'Trucos' : 'Curso'} · IA aplicada al marketing · Shionogi`;
     if (lesson && tab==='prompt' && pcode && lesson.prompts.some(x=>x[3]===pcode)) {
       requestAnimationFrame(()=>{const target=document.getElementById('prompt-'+pcode);if(!target)return;target.classList.add('target-prompt');target.scrollIntoView({block:'start',behavior:'instant'})});
     } else if (sameLessonTabChange) {
@@ -1147,7 +1150,10 @@
   const openSearchBtn = document.getElementById('open-search');
   const closeSearchBtn = document.getElementById('search-close');
 
-  const searchIndex = [];
+  const searchIndex = [{
+    group:'Taller', title:'Trucos para marketing', sub:'60 ejemplos con pasos y fuentes',
+    keywords:'trucos para marketing ejemplos consejos', action:()=>{location.hash='#trucos'}
+  }];
   lessons.forEach((l, i) => {
     searchIndex.push({
       group: 'Dinámicas',
@@ -1196,6 +1202,7 @@
     group:'Materiales generales',title:label,sub:'Apertura y cierre',badge:ext,keywords:label+' '+url,
     action:()=>isPreviewable(ext)?openFileDrawer(url,label,ext):window.open(url,'_blank','noopener,noreferrer')
   }));
+  searchIndex.push(...tips.index());
   let activeSearchItems = [];
   let activeSearchIdx = 0;
 
@@ -1376,7 +1383,7 @@
       if (!urls[0] || !(await copyText(urls.join('\n')))) return;
       urls.forEach(url => copiedUrls.add(url));
       flashCopiedButton(b, group ? 'Enlaces copiados' : 'Copiada');
-      toast(group ? `${urls.length} enlaces copiados · ${group.name}` : 'URL copiada para pegar en NotebookLM');
+      toast(group ? `${urls.length} enlaces copiados · ${group.name}` : 'URL copiada para pegar en Gemini Notebook');
       return;
     }
 

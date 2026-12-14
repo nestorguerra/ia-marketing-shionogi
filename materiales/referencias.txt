@@ -23,7 +23,7 @@ https://support.microsoft.com/es-es/microsoft-365-copilot/get-started-with-resea
 Claude · Investigación profunda
 https://support.claude.com/es/articles/11088861-usar-investigacion-en-claude
 
-NOTEBOOKLM · Dos cuadernos independientes
+GEMINI NOTEBOOK · Dos cuadernos independientes
 
 [S1] Senshio · Ficha técnica y prospecto
 EMA · 25/11/2024 · 28 páginas. Copia íntegra en materiales/02-cuaderno. Fecha de actualización en EMA o CIMA, o de publicación del informe.
@@ -57,7 +57,7 @@ https://www.sanidad.gob.es/farmacia/medicamentos.do?cn=723501&metodo=verDetalle
 Sanidad · BIFIMED · CN 665149
 https://www.sanidad.gob.es/farmacia/medicamentos.do?cn=665149&metodo=verDetalle
 
-NotebookLM · Añadir fuentes, chat y Studio
+Gemini Notebook · Añadir fuentes, chat y Studio
 https://support.google.com/gemininotebook/answer/16206563?hl=es
 https://support.google.com/gemininotebook/answer/16215270?hl=es
 https://support.google.com/gemininotebook/answer/16454555?hl=es

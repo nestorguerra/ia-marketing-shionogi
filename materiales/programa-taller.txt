@@ -3,7 +3,7 @@ Horario peninsular español
 
 10:00–10:45   Apertura, prueba inicial sin IA y primer brief en Copilot   ·   45 min
 10:45–11:20   Gemini Deep Research   ·   35 min
-11:20–11:55   NotebookLM   ·   35 min
+11:20–11:55   Gemini Notebook   ·   35 min
 11:55–12:10   Pausa y cambio de roles en la pareja   ·   15 min
 12:10–12:50   Agentes · Dots de ChatGPT   ·   40 min
 12:50–13:05   Vibe coding · Página del evento   ·   15 min
