@@ -33,7 +33,7 @@
     ['recursos', 'Recursos']
   ];
 
-  const revision = location.protocol === 'file:' ? '' : '?v=20261214.8';
+  const revision = location.protocol === 'file:' ? '' : '?v=20261214.9';
   const kit = (location.protocol==='file:'?'https://nestorguerra.github.io/ia-marketing-shionogi/':'')+'descargas/Taller-IA-Marketing-Shionogi.zip' + revision;
   const pb = 'descargas/Guia-IA-Marketing-Shionogi.pdf' + revision;
   const picAlt = {
@@ -352,7 +352,13 @@
 
         <div class="hero-media">
           <div class="hero-poster-wrap">
-            <img class="hero-poster-img" src="assets/hero.webp" alt="${e(picAlt.hero)}" width="1280" height="720">
+            <img class="hero-poster-img" src="assets/portada-taller.webp" alt="" width="1280" height="720" fetchpriority="high">
+            <button type="button" class="video-open" data-video aria-haspopup="dialog" aria-controls="presentacion">
+              <span class="video-label">
+                <span class="video-play">${icon('play')}</span>
+                <span><strong>Ver presentación</strong><small>2:42 · Subtítulos en español</small></span>
+              </span>
+            </button>
           </div>
         </div>
       </section>
@@ -431,7 +437,7 @@
       <section class="offline-strip">
         <div>
           <h2>Guía y materiales sin conexión</h2>
-          <p>Descarga el ZIP, descomprímelo y abre index.html. Podrás consultar la guía, los mapas y las fichas, y probar la página del evento. Las herramientas de IA y los enlaces externos requieren conexión.</p>
+          <p>Descarga el ZIP, descomprímelo y abre index.html. Podrás ver el vídeo, consultar la guía, los trucos y las fichas, y probar la página del evento. Las herramientas de IA y los enlaces externos requieren conexión.</p>
         </div>
         <div class="head-actions">
           ${downloads()}
@@ -582,7 +588,10 @@
           <h1 class="page-title">Materiales del taller</h1>
           <p class="page-lead">Elige una dinámica para ver sus archivos. Los prompts están dentro de cada ejercicio.</p>
         </div>
-        <div class="head-actions">${downloads()}</div>
+        <div class="head-actions">
+          <button type="button" class="btn outline" data-video aria-haspopup="dialog" aria-controls="presentacion">${icon('play')}<span>Ver presentación</span></button>
+          ${downloads()}
+        </div>
       </div>
 
       <div class="materials-toolbar">
@@ -1289,8 +1298,39 @@
     }
   });
 
+  // Cargar el MP4 solo cuando alguien solicita la presentación.
+  const panel = document.getElementById('presentacion');
+  const player = document.getElementById('video-taller');
+  const playerError = document.getElementById('video-error');
+  function openVideo() {
+    playerError.hidden = true;
+    panel.showModal();
+    player.src = document.getElementById('video-download').href;
+    player.play().catch(() => {
+      // Los controles permiten iniciar el vídeo si el navegador bloquea el arranque.
+      if (panel.open && player.error) playerError.hidden = false;
+    });
+  }
+  player.addEventListener('error', () => {
+    if (panel.open && player.hasAttribute('src')) playerError.hidden = false;
+  });
+  document.getElementById('video-close').addEventListener('click', () => panel.close());
+  panel.addEventListener('click', ev => {
+    if (ev.target !== panel) return;
+    const r = panel.getBoundingClientRect();
+    if (ev.clientX < r.left || ev.clientX > r.right || ev.clientY < r.top || ev.clientY > r.bottom) panel.close();
+  });
+  panel.addEventListener('close', () => {
+    if (panel.open) return;
+    player.pause();
+    player.removeAttribute('src');
+    player.load();
+  });
+  window.addEventListener('hashchange', () => { if (panel.open) panel.close(); });
+
   // Global keyboard shortcuts
   window.addEventListener('keydown', ev => {
+    if (panel.open) return;
     if ((ev.metaKey || ev.ctrlKey) && ev.key.toLowerCase() === 'k') {
       ev.preventDefault();
       if (searchModal.hidden) openSearch();
@@ -1309,6 +1349,8 @@
   app.addEventListener('click', async ev => {
     const b = ev.target.closest('button');
     if (!b) return;
+
+    if (b.hasAttribute('data-video')) return openVideo();
 
     // 2. Step checklist toggle
     if (b.dataset.toggleStep !== undefined && route.lesson) {

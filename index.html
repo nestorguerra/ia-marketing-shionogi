@@ -10,11 +10,12 @@
   <title>IA aplicada al marketing · Shionogi</title>
   <link rel="icon" type="image/webp" href="assets/icono-6.webp">
   <link rel="stylesheet" href="assets/site.css?v=20261214.5">
-  <script src="assets/contenido.js?v=20261214.8" defer></script>
-  <script src="assets/archivos.js?v=20261214.8" defer></script>
-  <link rel="stylesheet" href="assets/trucos.css?v=20261214.8">
-  <script src="assets/trucos.js?v=20261214.8" defer></script>
-  <script src="assets/curso.js?v=20261214.8" defer></script>
+  <script src="assets/contenido.js?v=20261214.9" defer></script>
+  <script src="assets/archivos.js?v=20261214.9" defer></script>
+  <link rel="stylesheet" href="assets/trucos.css?v=20261214.9">
+  <script src="assets/trucos.js?v=20261214.9" defer></script>
+  <link rel="stylesheet" href="assets/video.css?v=20261214.9">
+  <script src="assets/curso.js?v=20261214.9" defer></script>
 </head>
 <body>
   <a class="skip" href="#contenido-principal">Saltar al contenido</a>
@@ -74,7 +75,7 @@
         <a href="#agenda">Programa</a>
         <a href="#materiales">Materiales</a>
         <a href="#trucos">Trucos</a>
-        <a href="descargas/Guia-IA-Marketing-Shionogi.pdf?v=20261214.8" download>Guía PDF</a>
+        <a href="descargas/Guia-IA-Marketing-Shionogi.pdf?v=20261214.9" download>Guía PDF</a>
       </div>
     </div>
   </footer>
@@ -118,11 +119,27 @@
     </div>
   </div>
 
+  <dialog id="presentacion" class="video-panel" aria-labelledby="video-title">
+    <div class="video-panel-header">
+      <h2 id="video-title">Guía del taller de marketing</h2>
+      <button type="button" class="icon-btn" id="video-close" aria-label="Cerrar vídeo" autofocus>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <video id="video-taller" controls playsinline preload="none" aria-label="Las cinco dinámicas y cómo utilizar el taller. Vídeo con subtítulos en español."></video>
+    <p id="video-error" role="alert" hidden>No se ha podido abrir el vídeo. Puedes descargar el MP4 o leer la transcripción.</p>
+    <div class="video-panel-footer">
+      <span>Presentadora y voz generadas con IA</span>
+      <a href="assets/transcripcion.txt" target="_blank" rel="noopener">Leer transcripción</a>
+      <a id="video-download" href="assets/guia-taller.mp4" download="Guia-del-taller-Shionogi.mp4">Descargar MP4</a>
+    </div>
+  </dialog>
+
   <div class="toast" id="notice" role="status" aria-live="polite"></div>
 
   <noscript>
     <div class="wrap noscript-box">
-      <p>Activa JavaScript para acceder a las dinámicas interactivas. Mientras tanto, puedes <a href="descargas/Guia-IA-Marketing-Shionogi.pdf?v=20261214.8">descargar la guía en PDF</a> o <a href="descargas/Taller-IA-Marketing-Shionogi.zip?v=20261214.8">el paquete de materiales (ZIP)</a>.</p>
+      <p><a href="assets/guia-taller.mp4">Ver el vídeo de presentación</a>. Activa JavaScript para acceder a las dinámicas interactivas. Mientras tanto, puedes <a href="descargas/Guia-IA-Marketing-Shionogi.pdf?v=20261214.9">descargar la guía en PDF</a> o <a href="descargas/Taller-IA-Marketing-Shionogi.zip?v=20261214.9">el paquete de materiales (ZIP)</a>.</p>
     </div>
   </noscript>
 </body>

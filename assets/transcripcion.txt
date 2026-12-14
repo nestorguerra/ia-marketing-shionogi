@@ -1,0 +1,50 @@
+IA APLICADA AL MARKETING  /  SHIONOGI
+Transcripción del vídeo   ·   14 de diciembre de 2026
+
+00:00   La pregunta
+¿Vídeo corto o carrusel? Imaginad que solo podéis encargar una pieza. ¿Qué datos os ayudarían a elegir?
+
+00:08   El taller
+Bienvenidos al taller de inteligencia artificial aplicada al marketing de Shionogi. Hoy vais a trabajar por parejas en cinco dinámicas.
+
+00:18   Investigación
+Primero, con Gemini Deep Research, buscaréis campañas parecidas a «Te Toca». Antes de recomendar un formato, abrid dos fuentes y comprobad adónde lleva cada anuncio.
+
+00:30   Gemini Notebook
+Después, en Gemini Notebook, compararéis fichas técnicas. ¿Qué diferencia podéis demostrar con una cita? ¿Qué tendríais que preguntar a las usuarias?
+
+00:39   Agentes
+En la tercera práctica, un agente de inteligencia artificial os ayudará a elegir entre dos hoteles. ¿Cómo cambia el presupuesto si vienen cuatro personas más?
+
+00:50   Vibe coding
+En la cuarta práctica, crearéis la página de inscripción del evento. Probad el formulario en el móvil con datos ficticios. Después, pedid a la inteligencia artificial que corrija los fallos.
+
+01:03   Imágenes
+Por último, crearéis cuatro imágenes para contar el recorrido de un paciente ficticio. ¿Qué pregunta se hace en cada momento?
+
+01:12   Guía paso a paso
+Os enseño cómo empezar. En Curso, abrid la primera dinámica. La Guía paso a paso indica qué hacer y cuánto tiempo lleva cada tarea.
+
+01:21   Prompts
+En Prompts, buscad el 1A. Pulsad «Copiar prompt», pegadlo en un chat normal de Gemini y enviadlo.
+
+01:30   Deep Research
+Copiad la respuesta, abrid otro chat y activad Deep Research. Pegad el texto y revisad el plan antes de investigar. Aquí no hace falta adjuntar nada.
+
+01:40   Recursos
+En Recursos tenéis los archivos de cada práctica. Para Gemini Notebook, podéis copiar los enlaces de vuestro cuaderno o descargar los documentos.
+
+01:51   Progreso
+Al terminar, pulsad «Marcar como completada». Arriba veréis vuestro progreso. En Programa podéis consultar los horarios.
+
+02:00   Materiales
+Para llevaros todo el taller, entrad en Materiales. Descargad el archivo ZIP, descomprimidlo y abrid el fichero index.html.
+
+02:09   Guía y archivos
+También podéis descargar la guía en PDF o filtrar por dinámica para localizar un archivo. Los asistentes de IA necesitan conexión.
+
+02:19   Prueba inicial y final
+Antes de empezar, haced la prueba inicial sin inteligencia artificial. Al final, repetid el ejercicio con otro caso y con ayuda de la IA. Comparad los tiempos, incluida la revisión.
+
+02:32   Acceso al taller
+Escanead el código para abrir el taller y tener los materiales a mano. ¿Empezamos?
