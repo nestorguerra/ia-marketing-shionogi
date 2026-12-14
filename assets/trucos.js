@@ -235,7 +235,7 @@
     {
       "label": "Claude Duet",
       "ref": "cla1",
-      "hint": "Trabaja con la conversación de prueba, sin tareas programadas. Si Duet tiene acceso a herramientas de trabajo, usa un chat aislado sin conectores para esta simulación."
+      "hint": "Para cuentas facturadas en el EEE, Duet aún no está disponible. Ensaya el ejemplo en un chat autorizado con texto ficticio y sin conectores."
     },
     {
       "label": "Tasks de Gemini",
@@ -1295,8 +1295,10 @@
     const names = ['Brief y datos','Investigación','Gemini Notebook','Agentes','Vibe coding','Imágenes'];
     const tools = herramientas.map((rows,group)=>rows.map((tool,k)=>({
       ...tool, group, key:group+'-'+k,
-      url: group ? lessons[group-1].shortcuts[k][1] : lessons[0].shortcuts[1][1]
-    })));
+      // Conservar los identificadores de los trucos aunque cambien los accesos del módulo.
+      url: group===3 ? lessons[group-1].shortcuts.find(([label])=>label===tool.label)?.[1]
+        : group ? lessons[group-1].shortcuts[k]?.[1] : lessons[0].shortcuts[1][1]
+    })).filter(tool=>tool.url));
     const flat = tools.flat();
     const ym = iso => {
       const [,mo,day] = iso.split('-');

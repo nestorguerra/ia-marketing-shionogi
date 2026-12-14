@@ -10,4 +10,6 @@ Horario peninsular español
 13:05–13:30   Generación de imágenes · Recorridos del paciente   ·   25 min
 13:30–14:00   Prueba con IA, revisión cruzada y propuesta de piloto   ·   30 min
 
+Las 14 fichas son opciones de práctica para las cinco dinámicas. No alargan el programa. Entra en «14 casos», elige un área o una herramienta y abre el encargo de tu equipo.
+
 https://nestorguerra.github.io/ia-marketing-shionogi/

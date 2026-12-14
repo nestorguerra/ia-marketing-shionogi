@@ -72,14 +72,10 @@ https://help.openai.com/es-419/articles/20001066-skills-in-chatgpt
 Claude Duet
 https://claude.ai/duet
 
-Tasks de Gemini · Elige «Tarea» para empezar
-https://gemini.google.com/tasks
-
 Muse de Meta
 https://muse.ai/
 
-Grok Bot de X
-https://grok.com/product/bot
+Otras referencias · Tasks de Gemini y Grok Bot de X
 
 Salones de Rafaelhoteles Atocha
 https://www.rafaelhoteles.com/eventos/nuestros-salones/
@@ -130,3 +126,88 @@ Herramientas de imagen
 https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/
 https://openai.com/index/introducing-images-2-6/
 https://support.microsoft.com/es-es/microsoft-365-copilot/create-ai-generated-images-with-the-microsoft-365-copilot-app
+
+14 CASOS · FUENTES ADICIONALES · 14 DE DICIEMBRE DE 2026
+
+Sanidad · Hablemos de la menopausia
+https://www.sanidad.gob.es/campannas/campanas25/menopausia/materiales.htm
+
+Foro Español de Pacientes · Lo que cambia en nosotras
+https://pacientesfep.org/campana/lo-que-cambia-en-nosotras/
+
+Microsoft · Añadir referencias
+https://support.microsoft.com/es-es/microsoft-365-copilot/add-references-to-your-microsoft-365-copilot-notebook
+
+Microsoft · Modos de razonamiento
+https://support.microsoft.com/es-es/microsoft-365-copilot/conversation-modes-in-microsoft-copilot
+
+OpenAI · Personalizar un dot
+https://learn.chatgpt.com/docs/dots/getting-started
+
+Anthropic · Acceso a Duet en Europa
+https://support.claude.com/es/articles/17631495-comienza-con-claude-duet
+
+Meta · Muse en España
+https://about.fb.com/es/news/2026/12/llega-a-espana-muse-el-agente-personal-de-ia-que-tu-controlas/
+
+Microsoft · Escribir una solicitud
+https://support.microsoft.com/es-es/microsoft-365-copilot/write-a-great-prompt-in-microsoft-365-copilot
+
+Fetcroja · Información de EMA · PDF
+https://www.ema.europa.eu/es/documents/product-information/fetcroja-epar-product-information_es.pdf
+
+OpenAI · Proyectos en ChatGPT
+https://help.openai.com/es-es/articles/10169521-projects-in-chatgpt
+
+PRAN · Equipos PROA hospitalarios
+https://resistenciaantibioticos.es/es/publicaciones/norma-para-la-certificacion-de-los-equipos-proa-hospitalarios
+
+Hospital Universitario El Escorial · Docencia
+https://www.comunidad.madrid/hospital/elescorial/profesionales/unidad-enfermedades-infecciosas-proa
+
+OpenAI · Responses API
+https://developers.openai.com/api/reference/resources/responses/methods/create
+
+ElevenLabs · Texto a voz
+https://elevenlabs.io/docs/api-reference/text-to-speech/convert/
+
+X · Alcance de las búsquedas de Grok
+https://help.x.com/es/using-x/about-grok
+
+BOE · Buscador oficial
+https://www.boe.es/buscar/boe.php
+
+BOE · Alertas
+https://www.boe.es/alertas/
+
+Congreso · Iniciativas
+https://www.congreso.es/es/busqueda-de-iniciativas
+
+Senado · Datos de iniciativas
+https://www.senado.es/web/relacionesciudadanos/datosabiertos/catalogodatos/iniciativas/index.html
+
+AEMPS · Notas informativas
+https://www.aemps.gob.es/comunicacion/notas-informativas-medicamentos-de-uso-humano/
+
+OpenAI · Tareas programadas
+https://help.openai.com/es-es/articles/10291617-scheduled-tasks-in-chatgpt
+
+OpenAI · GPT-6.3 Astra
+https://learn.chatgpt.com/docs/whats-new/gpt-63-astra
+
+Anthropic · Claude Fable 5.2
+https://www.anthropic.com/claude-fable-and-mythos-5-2
+
+Google · Gemini 4 Carbon
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/
+
+BOE · Orden SND/1053/2026
+https://boe.es/diario_boe/txt.php?id=BOE-A-2026-20825&lang=es
+
+Congreso · Pregunta 184/20667 · PDF
+https://www.congreso.es/entradap/l15p/e6/e_0064674_n_000.pdf
+
+AEMPS · Jornada PRAN 2026
+https://www.aemps.gob.es/informa/conectar-para-proteger-la-jornada-pran-2026-apuesta-por-el-dialogo-y-el-arte-frente-a-la-resistencia-a-los-antimicrobianos/
+
+Los documentos de ejemplo del caso 13 sirven para reconocer tipos de fuente. Las filas con código SIM son ficticias. Si una web no está accesible, registra el límite y comprueba la fuente directamente.

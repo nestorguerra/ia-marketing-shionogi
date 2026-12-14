@@ -1,0 +1,27 @@
+SHIONOGI ESPAÑA · CASO 08
+Una plantilla reutilizable para agentes
+
+1. Objetivo. ¿Qué decisión debe preparar el agente?
+2. Entradas. Escribe qué datos de aula puede utilizar y cuáles faltan.
+3. Conectores. ¿Qué servicio daría acceso a la fuente? Prueba con texto ficticio antes de conceder permisos.
+4. Habilidad. Define una secuencia que se pueda repetir con datos distintos.
+5. Memoria. Distingue la preferencia estable de los datos de esta sesión que deben caducar.
+6. Límites. Señala en qué momento debe detenerse para revisión humana.
+7. Resultado. Describe el archivo, la tabla o el borrador y cómo comprobarlo.
+8. Prueba de cambio. Modifica un dato y repite el ejercicio.
+
+DOT · PIEZAS DE CAMPAÑA
+W1 ofrece una guía para usuarias y W2 un kit profesional.
+A · «Recibe tu kit» para usuarias, enlazado a W2.
+B · «Consulta el kit» para profesionales, enlazado a W2.
+Cambia solo el público de A.
+
+DUET · REVISIÓN INTERNA
+Marketing revisará el guion el martes. Medical necesita la versión final. La agencia entregará las ilustraciones el miércoles. Falta asignar accesibilidad. La reunión es el jueves.
+Repite con entrega el viernes. Si Duet no está disponible, trabaja con estas notas en un chat autorizado.
+
+MUSE · SESIÓN DE TRABAJO
+Seis asistentes en tres parejas, una pantalla y 25 minutos. Compara dos aperturas, prueba el enlace y decide el siguiente experimento.
+Repite con solo 15 minutos.
+
+Todos los encargos son ficticios. El ejercicio termina en la propuesta. No se conectan cuentas, envían mensajes ni modifican calendarios.

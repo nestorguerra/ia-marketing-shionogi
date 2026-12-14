@@ -1,0 +1,7 @@
+﻿tipo;periodo;origen;identificador;estado;fecha_efectos;detalle
+SIMULACIÓN;Anterior;Congreso;SIM-17;Presentada;No aplica;Pregunta de aula
+SIMULACIÓN;Actual;Congreso;SIM-17;Respuesta publicada;No aplica;Mismo expediente
+SIMULACIÓN;Actual;Medio de ejemplo;SIM-17;Reproducción;No aplica;Copia de la respuesta del Congreso
+SIMULACIÓN;Actual;BOE;SIM-28;Publicada;Por comprobar;Publicación ficticia del viernes
+SIMULACIÓN;Actual;Senado;;Sin acceso;No aplica;Fuente pendiente
+SIMULACIÓN;Actual;AEMPS;;Consultada;No aplica;Sin novedades localizadas

@@ -1,0 +1,24 @@
+SHIONOGI ESPAÑA · CASO 13
+Ejemplos históricos para reconocer tres tipos de documentos
+Fuentes oficiales consultadas el 14 de diciembre de 2026
+
+1 · Disposición publicada
+Orden SND/1053/2026 de 1 de octubre, sobre actualización del sistema de precios de referencia de medicamentos en el SNS.
+BOE-A-2026-20825 · BOE del 7 de octubre de 2026.
+https://boe.es/diario_boe/txt.php?id=BOE-A-2026-20825&lang=es
+Comprobación de aula. Localiza la fecha de la orden, la de publicación, las disposiciones sobre efectos y los anexos. No asumas que afecta a un producto determinado.
+
+2 · Respuesta del Gobierno a una pregunta escrita
+Congreso · Pregunta 184/20667 de la XV Legislatura sobre resistencia a los antimicrobianos.
+https://www.congreso.es/entradap/l15p/e6/e_0064674_n_000.pdf
+Comprobación de aula. Distingue el número de la pregunta del identificador del archivo. Describe qué dice la respuesta y verifica si existe una disposición aplicable antes de atribuirle efectos normativos.
+
+3 · Comunicación institucional
+AEMPS · Jornada PRAN del 18 de noviembre de 2026.
+https://www.aemps.gob.es/informa/conectar-para-proteger-la-jornada-pran-2026-apuesta-por-el-dialogo-y-el-arte-frente-a-la-resistencia-a-los-antimicrobianos/
+Comprobación de aula. Identifica la finalidad informativa y separa una actividad de sensibilización de un cambio regulatorio.
+
+ACTIVIDAD
+Introduce las tres referencias en un registro con organismo, fecha, tipo, identificador, alcance confirmado, comprobación pendiente y enlace. Confirma la fecha de publicación antes de incluir una referencia en el resumen de la última semana. Marca cualquier enlace inaccesible.
+
+Estas fuentes sirven para probar el método. El archivo registro-simulado.csv contiene una segunda actividad con expedientes inventados y no guarda relación con estos documentos.

@@ -33,7 +33,7 @@
     ['recursos', 'Recursos']
   ];
 
-  const revision = location.protocol === 'file:' ? '' : '?v=20261214.9';
+  const revision = location.protocol === 'file:' ? '' : '?v=20261214.10';
   const kit = (location.protocol==='file:'?'https://nestorguerra.github.io/ia-marketing-shionogi/':'')+'descargas/Taller-IA-Marketing-Shionogi.zip' + revision;
   const pb = 'descargas/Guia-IA-Marketing-Shionogi.pdf' + revision;
   const picAlt = {
@@ -394,6 +394,7 @@
       </div>
 
       <div class="trial-links">
+        <a class="text-link" href="#casos">${icon('spark')} 14 casos de Shionogi</a>
         <a class="text-link" href="${trialURL}" target="_blank" rel="noopener">${icon('clock')} Prueba inicial y final</a>
         <button type="button" class="text-link" data-preview-url="materiales/brief-inicial.txt" data-preview-title="Primer brief en Copilot" data-preview-kind="TXT">${icon('file')} Primer brief</button>
         <a class="text-link" href="${pb}" target="_blank" rel="noopener">${icon('file')} Guía PDF</a>
@@ -437,7 +438,7 @@
       <section class="offline-strip">
         <div>
           <h2>Guía y materiales sin conexión</h2>
-          <p>Descarga el ZIP, descomprímelo y abre index.html. Podrás ver el vídeo, consultar la guía, los trucos y las fichas, y probar la página del evento. Las herramientas de IA y los enlaces externos requieren conexión.</p>
+          <p>Descarga el ZIP, descomprímelo y abre index.html. Podrás ver el vídeo, consultar la guía, los 60 trucos y los 14 casos, ensayar la entrevista y probar la página del evento. Las herramientas de IA y los enlaces externos requieren conexión.</p>
         </div>
         <div class="head-actions">
           ${downloads()}
@@ -515,6 +516,11 @@
   let matQuery = '';
 
   const generalFiles = window.CURSO.generalFiles;
+  const caseFiles = [
+    ['14 fichas con 32 prompts', 'materiales/casos/14-casos.txt', 'TXT'],
+    ...Object.values(window.CASOS_SHIONOGI.links).filter(([,url])=>url.startsWith('materiales/casos/'))
+      .map(([label,url])=>[label.split(' · ')[0],url,url.split('.').pop().toUpperCase()])
+  ];
   const norm = s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
 
   function renderMaterialsGrid() {
@@ -529,6 +535,15 @@
         linkLabel: `Abrir recursos de la dinámica ${i + 1}`,
         files: l.files
       })),
+      {
+        id: 'casos',
+        eyebrow: 'Prácticas complementarias',
+        title: '14 casos de Shionogi',
+        note: 'Descarga todas las fichas o abre un ejemplo de aula para trabajarlo en pareja.',
+        link: '#casos',
+        linkLabel: 'Abrir los casos',
+        files: caseFiles
+      },
       {
         id: 'general',
         eyebrow: 'Generales',
@@ -579,6 +594,7 @@
     const filterButtons = [
       ['all', 'Todos'],
       ...lessons.map((l, i) => [l.id, `0${i + 1} ${l.short}`]),
+      ['casos', '14 casos'],
       ['general', 'Generales']
     ];
 
@@ -586,9 +602,10 @@
       <div class="page-hero-bar">
         <div>
           <h1 class="page-title">Materiales del taller</h1>
-          <p class="page-lead">Elige una dinámica para ver sus archivos. Los prompts están dentro de cada ejercicio.</p>
+          <p class="page-lead">Elige una dinámica para ver sus archivos. En los 14 casos también puedes descargar las fichas de práctica.</p>
         </div>
         <div class="head-actions">
+          <a class="btn outline" href="#casos">${icon('spark')} Ver los 14 casos</a>
           <button type="button" class="btn outline" data-video aria-haspopup="dialog" aria-controls="presentacion">${icon('play')}<span>Ver presentación</span></button>
           ${downloads()}
         </div>
@@ -874,6 +891,7 @@
               <h1 class="lesson-title">${e(l.title)}</h1>
               <p class="lesson-lead">${e(l.desc)}</p>
               <div class="lesson-quick-launch">
+                <a class="btn soft small" href="#casos/dinamica/${e(l.id)}" data-case-access>${icon('spark')}<span>${casebook.listFor(l.id).length} casos de Shionogi</span></a>
                 ${primaryTool ? `<a class="btn small" href="${e(primaryTool[1])}" target="_blank" rel="noopener noreferrer">${icon('external')}<span>Abrir ${e(primaryTool[0])}</span></a>` : ''}
                 ${t === 'prompt'
                   ? `<a class="btn outline small" href="${href(l, 'recursos')}" data-header-secondary>${icon('file')}<span>Ver recursos</span></a>`
@@ -953,6 +971,7 @@
   // Router (with Partial Tab Updates to preserve Timer & Scroll!)
   // =========================================================================
   const tips = window.crearTrucos({ app, lessons, e, norm, icon, copyText, flashCopiedButton, toast });
+  const casebook = window.crearCasos({ app, lessons, e, norm, icon, copyText, flashCopiedButton, toast });
   let route = {};
   let prevRouteKey = null;
 
@@ -972,8 +991,9 @@
       const validCode = lesson.prompts.some(p => p[3] === pcode);
       history.replaceState(null, '', href(lesson, 'prompt') + (validCode ? '/' + pcode : ''));
     }
-    const view = lesson ? 'inicio' : (['agenda', 'materiales', 'trucos'].includes(sect) ? sect : 'inicio');
-    const routeKey = lesson ? `lesson:${lesson.id}` : view;
+    const view = lesson ? 'inicio' : (['agenda', 'materiales', 'trucos', 'casos'].includes(sect) ? sect : 'inicio');
+    const routeKey = lesson ? `lesson:${lesson.id}` : view === 'casos' ? hash : view;
+    if (route.view === 'casos') casebook.stop();
 
     const sameLessonTabChange = lesson && prevRouteKey === routeKey && app.querySelector('#lesson-tab-content');
 
@@ -1013,7 +1033,9 @@
           ? program()
           : view === 'materiales'
             ? materials()
+            : view === 'casos' ? casebook.page(id, sub)
             : view === 'trucos' ? tips.page() : home();
+      if (view === 'casos') casebook.mount(id, sub);
       if (view === 'trucos') tips.mount(id, sub);
       if (prevRouteKey !== null && prevRouteKey !== routeKey) {
         window.scrollTo({ top: 0, behavior: 'instant' });
@@ -1027,7 +1049,7 @@
       else a.removeAttribute('aria-current');
     }
 
-    document.title = `${lesson ? lesson.short : view === 'agenda' ? 'Programa' : view === 'materiales' ? 'Materiales' : view === 'trucos' ? 'Trucos' : 'Curso'} · IA aplicada al marketing · Shionogi`;
+    document.title = `${lesson ? lesson.short : view === 'agenda' ? 'Programa' : view === 'materiales' ? 'Materiales' : view === 'trucos' ? 'Trucos' : view === 'casos' ? casebook.title(sub) : 'Curso'} · IA aplicada al marketing · Shionogi`;
     if (lesson && tab==='prompt' && pcode && lesson.prompts.some(x=>x[3]===pcode)) {
       requestAnimationFrame(()=>{const target=document.getElementById('prompt-'+pcode);if(!target)return;target.classList.add('target-prompt');target.scrollIntoView({block:'start',behavior:'instant'})});
     } else if (sameLessonTabChange) {
@@ -1211,6 +1233,11 @@
     group:'Materiales generales',title:label,sub:'Apertura y cierre',badge:ext,keywords:label+' '+url,
     action:()=>isPreviewable(ext)?openFileDrawer(url,label,ext):window.open(url,'_blank','noopener,noreferrer')
   }));
+  searchIndex.push(...casebook.index());
+  caseFiles.forEach(([label,url,ext])=>searchIndex.push({
+    group:'Materiales de los casos',title:label,sub:'Casos de Shionogi',badge:ext,keywords:label+' '+url,
+    action:()=>openFileDrawer(url,label,ext)
+  }));
   searchIndex.push(...tips.index());
   let activeSearchItems = [];
   let activeSearchIdx = 0;
@@ -1225,7 +1252,7 @@
     activeSearchIdx = 0;
 
     if (!matches.length) {
-      searchResults.innerHTML = `<div class="empty-state"><strong>Sin resultados para «${e(query)}»</strong><p>Prueba con Te Toca, Senshio, 3A, evento o paciente.</p></div>`;
+      searchResults.innerHTML = `<div class="empty-state"><strong>Sin resultados para «${e(query)}»</strong><p>Prueba con Te Toca, Senshio, BOE, entrevista u objeciones.</p></div>`;
       return;
     }
 

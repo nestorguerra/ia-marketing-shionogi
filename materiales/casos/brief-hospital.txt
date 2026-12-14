@@ -1,0 +1,31 @@
+SHIONOGI ESPAÑA · CASOS 10 Y 14
+Ensayo de revisión interna · Marketing, Medical y KAM
+
+Material simulado para detectar errores. No es una afirmación de producto aprobada.
+Frase deliberadamente inadecuada que hay que cuestionar y retirar
+«Una respuesta para todas las infecciones hospitalarias».
+
+Producto de estudio · Fetcroja.
+Usa la ficha técnica vigente y comprueba su apartado 4.1.
+CIMA · https://cima.aemps.es/cima/dochtml/ft/1201434/FT_1201434.html
+EMA · https://www.ema.europa.eu/es/documents/product-information/fetcroja-epar-product-information_es.pdf
+
+Construye una versión de la pregunta de apertura para cada perfil.
+• Enfermedades Infecciosas · alcance del mensaje y población.
+• Farmacia Hospitalaria · trazabilidad de la fuente y actualización.
+• Medicina Intensiva · claridad de un mensaje breve.
+• Medicina Interna · comprensión de términos y límites.
+
+Los focos anteriores son supuestos de entrenamiento. Prueba con personas ficticias de dos niveles de experiencia. Cambia una variable cada vez. Si el documento no está disponible, detén la revisión.
+
+Ficha para completar
+Perfil y experiencia
+Mensaje inicial que se está revisando
+Objeción simulada
+Fuente, fecha de consulta y pasaje
+Qué se puede documentar
+Qué sobra o debe retirarse
+Pregunta pendiente para Medical
+Pregunta que merece contrastarse en campo
+
+No hagas recomendaciones terapéuticas, no introduzcas historias clínicas y no presentes la reacción del modelo como investigación de mercado.

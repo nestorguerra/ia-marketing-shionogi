@@ -11,6 +11,12 @@ Descomprime el paquete completo y abre index.html en un navegador de escritorio.
 6. Para las imágenes elige un caso entre 5A y 5D. En 05-creatividad encontrarás Mapas-del-paciente.pdf con los cuatro recorridos ficticios. El prompt 5E sirve para corregir una sola escena.
 7. Al final vuelve a comparar.html y resuelve con IA la otra tarea. Incluye el tiempo de revisión. La guía contiene las pautas para contrastar las respuestas.
 
+En «14 casos» puedes consultar encargos por área, buscar una herramienta o filtrar por dinámica. Se trata de alternativas de práctica dentro de las cuatro horas o para después. La carpeta materiales/casos contiene las 14 fichas, 32 prompts y cinco materiales de apoyo.
+
+• En el caso 11 elige un perfil hospitalario y ensaya tres preguntas. La lectura en voz alta depende de que haya una voz local en español. La guía de las dos API explica una posible ampliación. La simulación funciona sin claves ni conexión.
+• En el caso 13 prepara un borrador de seguimiento, compara los dos periodos y revisa las fuentes. La web no activa tareas.
+• En el caso 14 elige especialidad y experiencia. El primer prompt cambia con la selección. Los perfiles y objeciones son simulados.
+
 En Trucos tienes 60 ejemplos. Filtra por dinámica o herramienta para ver los pasos. La consulta funciona sin conexión. Los enlaces a las fuentes y las herramientas requieren internet.
 
 Trabaja únicamente con cuentas y datos autorizados. No subas información interna ni personal. Los eventos, personajes, preguntas y ofertas son simulaciones. Estos materiales de formación carecen de validez clínica o promocional. Consulta los originales vigentes antes de reutilizar un dato.
